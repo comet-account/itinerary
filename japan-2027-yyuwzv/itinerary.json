@@ -249,7 +249,7 @@
       "address": "Tokyo / Mito transit planning allowance",
       "googleMapsUrl": null,
       "startTime": "2027-02-04T13:00",
-      "durationMinutes": 35,
+      "durationMinutes": 30,
       "alternatives": []
     },
     {
@@ -257,8 +257,8 @@
       "category": "food",
       "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 5 Chome−7−10 イグジットメルサ 7F",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Old%20Delhi%2C%20Japan%2C%20%E3%80%92104-0061%20Tokyo%2C%20Chuo%20City%2C%20Ginza%2C%205%20Chome%E2%88%927%E2%88%9210%20%E3%82%A4%E3%82%B0%E3%82%B8%E3%83%83%E3%83%88%E3%83%A1%E3%83%AB%E3%82%B5%207F&query_place_id=ChIJawXVyY-LGGAR3Np3Uh4Pf7Q",
-      "startTime": "2027-02-04T13:35",
-      "durationMinutes": 60,
+      "startTime": "2027-02-04T13:30",
+      "durationMinutes": 30,
       "alternatives": [
         {
           "name": "Vomero",
@@ -293,6 +293,15 @@
       ]
     },
     {
+      "name": "Ginza → teamLab transfer / entry buffer",
+      "category": "activity",
+      "address": "Tokyo / Mito transit planning allowance",
+      "googleMapsUrl": null,
+      "startTime": "2027-02-04T14:00",
+      "durationMinutes": 60,
+      "alternatives": []
+    },
+    {
       "name": "備前焼ギャラリー夢幻庵 銀座店 / Bizen-yaki Gallery Mugen-an Ginza — CLOSED THURSDAY / needs rescheduling",
       "category": "activity",
       "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 5 Chome−6−10 ミヤコビル ２F Ginza5-6-10 MIYAKO Buildg. Chuo-ku, TOKYO",
@@ -302,57 +311,11 @@
       "alternatives": []
     },
     {
-      "name": "Ginza Itoya — stationery flagship",
-      "category": "shopping",
-      "address": "2 Chome-7-15 Ginza, Chuo City, Tokyo 104-0061, Japan",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ginza%20Itoya%2C%202%20Chome-7-15%20Ginza%2C%20Chuo%20City%2C%20Tokyo%20104-0061%2C%20Japan&query_place_id=ChIJKQAKAOSLGGARwGhpOXWgfYo",
-      "startTime": "2027-02-04T15:15",
-      "durationMinutes": 15,
-      "alternatives": [
-        {
-          "name": "HIGASHIYA Ginza",
-          "category": "",
-          "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 1 Chome−7−7 ポーラ銀座ビル 2階",
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=HIGASHIYA%20GINZA%2C%20Japan%2C%20%E3%80%92104-0061%20Tokyo%2C%20Chuo%20City%2C%20Ginza%2C%201%20Chome%E2%88%927%E2%88%927%20%E3%83%9D%E3%83%BC%E3%83%A9%E9%8A%80%E5%BA%A7%E3%83%93%E3%83%AB%202%E9%9A%8E&query_place_id=ChIJM7rZi-OLGGARhHjf2ggZHAQ"
-        },
-        {
-          "name": "HARBS Lumine Yurakucho",
-          "category": "food",
-          "address": "Japan, 〒100-0006 Tokyo, Chiyoda City, Yurakucho, 2 Chome−5−1 ルミネ有楽町店 ルミネ1 二階",
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=HARBS%20LUMINE%20Yurakucho%2C%20Japan%2C%20%E3%80%92100-0006%20Tokyo%2C%20Chiyoda%20City%2C%20Yurakucho%2C%202%20Chome%E2%88%925%E2%88%921%20%E3%83%AB%E3%83%9F%E3%83%8D%E6%9C%89%E6%A5%BD%E7%94%BA%E5%BA%97%20%E3%83%AB%E3%83%9F%E3%83%8D1%20%E4%BA%8C%E9%9A%8E&query_place_id=ChIJ8yCSe-WLGGARAR2zuO1ArSY"
-        },
-        {
-          "name": "Ginza Tsuboyakiimo",
-          "category": "food",
-          "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 7 Chome−6−4 GINZA7BLDG 1階",
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ginza%20Tsuboyaki-imo%2C%20Japan%2C%20%E3%80%92104-0061%20Tokyo%2C%20Chuo%20City%2C%20Ginza%2C%207%20Chome%E2%88%926%E2%88%924%20GINZA7BLDG%201%E9%9A%8E&query_place_id=ChIJF19JGTyLGGARFwwVTCJksP8"
-        }
-      ]
-    },
-    {
-      "name": "Kaban Kobo Yamamoto Ginza — leather randoseru",
-      "category": "shopping",
-      "address": "Albore Ginza B1F, 2-4-18 Ginza, Chuo City, Tokyo 104-0061, Japan",
-      "googleMapsUrl": "https://maps.app.goo.gl/nn976JtkrDBVfJwF7",
-      "startTime": "2027-02-04T15:35",
-      "durationMinutes": 20,
-      "alternatives": []
-    },
-    {
-      "name": "Ginza → teamLab transfer / entry buffer",
-      "category": "activity",
-      "address": "Tokyo / Mito transit planning allowance",
-      "googleMapsUrl": null,
-      "startTime": "2027-02-04T15:55",
-      "durationMinutes": 35,
-      "alternatives": []
-    },
-    {
       "name": "teamLab Borderless Azabudai Hills",
       "category": "activity",
       "address": "Japan, 〒106-0041 Tokyo, Minato City, Toranomon, 5 Chome−９ Azabudai Hills Garden Plaza B, B1",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=teamLab%20Borderless%3A%20MORI%20Building%20DIGITAL%20ART%20MUSEUM%2C%20Japan%2C%20%E3%80%92106-0041%20Tokyo%2C%20Minato%20City%2C%20Toranomon%2C%205%20Chome%E2%88%92%EF%BC%99%20Azabudai%20Hills%20Garden%20Plaza%20B%2C%20B1&query_place_id=ChIJQ5Sa1PqJGGARUSaNKKOrMVg",
-      "startTime": "2027-02-04T16:30",
+      "startTime": "2027-02-04T15:00",
       "durationMinutes": 120,
       "alternatives": []
     },
@@ -361,8 +324,17 @@
       "category": "activity",
       "address": "Tokyo, Japan — exact fan-map photo pin",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Shibakoen%20%2B%20Children%E2%80%99s%20Peace%20Tower%2C%20Tokyo%2C%20Japan%20%E2%80%94%20exact%20fan-map%20photo%20pin",
-      "startTime": "2027-02-04T18:45",
-      "durationMinutes": 20,
+      "startTime": "2027-02-04T17:00",
+      "durationMinutes": 0,
+      "alternatives": []
+    },
+    {
+      "name": "Azabudai Hills → Ginza dinner transfer / arrival buffer",
+      "category": "transport",
+      "address": "",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Azabudai%20Hills%20%E2%86%92%20Ginza%20dinner%20transfer%20%2F%20arrival%20buffer",
+      "startTime": "2027-02-04T17:00",
+      "durationMinutes": 45,
       "alternatives": []
     },
     {
@@ -370,8 +342,8 @@
       "category": "restaurant",
       "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 5 Chome−6−10 銀座ミヤコビル ５階",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ginza%20Katsukami%2C%20Japan%2C%20%E3%80%92104-0061%20Tokyo%2C%20Chuo%20City%2C%20Ginza%2C%205%20Chome%E2%88%926%E2%88%9210%20%E9%8A%80%E5%BA%A7%E3%83%9F%E3%83%A4%E3%82%B3%E3%83%93%E3%83%AB%20%EF%BC%95%E9%9A%8E&query_place_id=ChIJkdPHpPyLGGARSrdppLJwIPU",
-      "startTime": "2027-02-04T20:00",
-      "durationMinutes": 120,
+      "startTime": "2027-02-04T18:00",
+      "durationMinutes": 90,
       "alternatives": [
         {
           "name": "Yakiniku Kappo Note / Azabu Note",
@@ -422,7 +394,7 @@
       "category": "food",
       "address": "Brown Place 4F, 7-8-13 Ginza, Chuo-ku, Tokyo 104-0061",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ginza%20Music%20Bar%2C%20Brown%20Place%204F%2C%207-8-13%20Ginza%2C%20Chuo-ku%2C%20Tokyo%20104-0061",
-      "startTime": "2027-02-04T22:45",
+      "startTime": "2027-02-04T20:00",
       "durationMinutes": 60,
       "alternatives": [
         {
@@ -986,6 +958,43 @@
       "alternatives": []
     },
     {
+      "name": "Kaban Kobo Yamamoto Ginza — leather randoseru",
+      "category": "shopping",
+      "address": "Albore Ginza B1F, 2-4-18 Ginza, Chuo City, Tokyo 104-0061, Japan",
+      "googleMapsUrl": "https://maps.app.goo.gl/nn976JtkrDBVfJwF7",
+      "startTime": "2027-02-08T11:15",
+      "durationMinutes": 20,
+      "alternatives": []
+    },
+    {
+      "name": "Ginza Itoya — stationery flagship",
+      "category": "shopping",
+      "address": "2 Chome-7-15 Ginza, Chuo City, Tokyo 104-0061, Japan",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ginza%20Itoya%2C%202%20Chome-7-15%20Ginza%2C%20Chuo%20City%2C%20Tokyo%20104-0061%2C%20Japan&query_place_id=ChIJKQAKAOSLGGARwGhpOXWgfYo",
+      "startTime": "2027-02-08T11:45",
+      "durationMinutes": 15,
+      "alternatives": [
+        {
+          "name": "HIGASHIYA Ginza",
+          "category": "",
+          "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 1 Chome−7−7 ポーラ銀座ビル 2階",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=HIGASHIYA%20GINZA%2C%20Japan%2C%20%E3%80%92104-0061%20Tokyo%2C%20Chuo%20City%2C%20Ginza%2C%201%20Chome%E2%88%927%E2%88%927%20%E3%83%9D%E3%83%BC%E3%83%A9%E9%8A%80%E5%BA%A7%E3%83%93%E3%83%AB%202%E9%9A%8E&query_place_id=ChIJM7rZi-OLGGARhHjf2ggZHAQ"
+        },
+        {
+          "name": "HARBS Lumine Yurakucho",
+          "category": "food",
+          "address": "Japan, 〒100-0006 Tokyo, Chiyoda City, Yurakucho, 2 Chome−5−1 ルミネ有楽町店 ルミネ1 二階",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=HARBS%20LUMINE%20Yurakucho%2C%20Japan%2C%20%E3%80%92100-0006%20Tokyo%2C%20Chiyoda%20City%2C%20Yurakucho%2C%202%20Chome%E2%88%925%E2%88%921%20%E3%83%AB%E3%83%9F%E3%83%8D%E6%9C%89%E6%A5%BD%E7%94%BA%E5%BA%97%20%E3%83%AB%E3%83%9F%E3%83%8D1%20%E4%BA%8C%E9%9A%8E&query_place_id=ChIJ8yCSe-WLGGARAR2zuO1ArSY"
+        },
+        {
+          "name": "Ginza Tsuboyakiimo",
+          "category": "food",
+          "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 7 Chome−6−4 GINZA7BLDG 1階",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ginza%20Tsuboyaki-imo%2C%20Japan%2C%20%E3%80%92104-0061%20Tokyo%2C%20Chuo%20City%2C%20Ginza%2C%207%20Chome%E2%88%926%E2%88%924%20GINZA7BLDG%201%E9%9A%8E&query_place_id=ChIJF19JGTyLGGARFwwVTCJksP8"
+        }
+      ]
+    },
+    {
       "name": "Departure-day lunch near Nihonbashi / Tokyo Station + optional coffee",
       "category": "food",
       "address": "Tokyo Station / airport transit",
@@ -1187,18 +1196,6 @@
       "category": "restaurant",
       "address": "Ginza Premier Building 2F, 1-8-2 Ginza, Chuo City, Tokyo 104-0061",
       "googleMapsUrl": "https://maps.app.goo.gl/XvfRsPt95WFPcBFQ9"
-    },
-    {
-      "name": "HARBS Lumine Yurakucho",
-      "category": "food",
-      "address": "Japan, 〒100-0006 Tokyo, Chiyoda City, Yurakucho, 2 Chome−5−1 ルミネ有楽町店 ルミネ1 二階",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=HARBS%20LUMINE%20Yurakucho%2C%20Japan%2C%20%E3%80%92100-0006%20Tokyo%2C%20Chiyoda%20City%2C%20Yurakucho%2C%202%20Chome%E2%88%925%E2%88%921%20%E3%83%AB%E3%83%9F%E3%83%8D%E6%9C%89%E6%A5%BD%E7%94%BA%E5%BA%97%20%E3%83%AB%E3%83%9F%E3%83%8D1%20%E4%BA%8C%E9%9A%8E&query_place_id=ChIJ8yCSe-WLGGARAR2zuO1ArSY"
-    },
-    {
-      "name": "Ginza Tsuboyakiimo",
-      "category": "food",
-      "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 7 Chome−6−4 GINZA7BLDG 1階",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ginza%20Tsuboyaki-imo%2C%20Japan%2C%20%E3%80%92104-0061%20Tokyo%2C%20Chuo%20City%2C%20Ginza%2C%207%20Chome%E2%88%926%E2%88%924%20GINZA7BLDG%201%E9%9A%8E&query_place_id=ChIJF19JGTyLGGARFwwVTCJksP8"
     },
     {
       "name": "Ginza Katsukami — tonkatsu tasting course",
@@ -1429,11 +1426,23 @@
       "googleMapsUrl": null
     },
     {
+      "name": "HARBS Lumine Yurakucho",
+      "category": "food",
+      "address": "Japan, 〒100-0006 Tokyo, Chiyoda City, Yurakucho, 2 Chome−5−1 ルミネ有楽町店 ルミネ1 二階",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=HARBS%20LUMINE%20Yurakucho%2C%20Japan%2C%20%E3%80%92100-0006%20Tokyo%2C%20Chiyoda%20City%2C%20Yurakucho%2C%202%20Chome%E2%88%925%E2%88%921%20%E3%83%AB%E3%83%9F%E3%83%8D%E6%9C%89%E6%A5%BD%E7%94%BA%E5%BA%97%20%E3%83%AB%E3%83%9F%E3%83%8D1%20%E4%BA%8C%E9%9A%8E&query_place_id=ChIJ8yCSe-WLGGARAR2zuO1ArSY"
+    },
+    {
+      "name": "Ginza Tsuboyakiimo",
+      "category": "food",
+      "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 7 Chome−6−4 GINZA7BLDG 1階",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ginza%20Tsuboyaki-imo%2C%20Japan%2C%20%E3%80%92104-0061%20Tokyo%2C%20Chuo%20City%2C%20Ginza%2C%207%20Chome%E2%88%926%E2%88%924%20GINZA7BLDG%201%E9%9A%8E&query_place_id=ChIJF19JGTyLGGARFwwVTCJksP8"
+    },
+    {
       "name": "Departure-day lunch near Nihonbashi / Tokyo Station + optional coffee",
       "category": "food",
       "address": "Tokyo Station / airport transit",
       "googleMapsUrl": null
     }
   ],
-  "version": "62f3b8e9354675903026d837b9d04236d33c75efa65a5f3e4220efb26002fdcf"
+  "version": "004b0d840a2e9c06e14a0066b4d0f3a588cf2b6037845d5106b37fe8d9f237a4"
 }
