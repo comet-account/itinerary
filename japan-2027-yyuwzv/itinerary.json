@@ -298,7 +298,7 @@
       "address": "Tokyo / Mito transit planning allowance",
       "googleMapsUrl": null,
       "startTime": "2027-02-04T14:00",
-      "durationMinutes": 60,
+      "durationMinutes": 45,
       "alternatives": []
     },
     {
@@ -315,8 +315,8 @@
       "category": "activity",
       "address": "Japan, 〒106-0041 Tokyo, Minato City, Toranomon, 5 Chome−９ Azabudai Hills Garden Plaza B, B1",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=teamLab%20Borderless%3A%20MORI%20Building%20DIGITAL%20ART%20MUSEUM%2C%20Japan%2C%20%E3%80%92106-0041%20Tokyo%2C%20Minato%20City%2C%20Toranomon%2C%205%20Chome%E2%88%92%EF%BC%99%20Azabudai%20Hills%20Garden%20Plaza%20B%2C%20B1&query_place_id=ChIJQ5Sa1PqJGGARUSaNKKOrMVg",
-      "startTime": "2027-02-04T15:00",
-      "durationMinutes": 120,
+      "startTime": "2027-02-04T14:45",
+      "durationMinutes": 135,
       "alternatives": []
     },
     {
@@ -388,6 +388,15 @@
           "googleMapsUrl": "https://maps.app.goo.gl/41aosXJQQQhY3REF6"
         }
       ]
+    },
+    {
+      "name": "talkative at Barneys New York Ginza — optional jewelry browse",
+      "category": "shopping",
+      "address": "Kojun Building, 6-8-7 Ginza, Chuo-ku, Tokyo 104-0061, Japan",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Barneys%20New%20York%20Ginza%20Store%2C%20Kojun%20Building%2C%206-8-7%20Ginza%2C%20Chuo-ku%2C%20Tokyo%20104-0061%2C%20Japan",
+      "startTime": "2027-02-04T19:30",
+      "durationMinutes": 20,
+      "alternatives": []
     },
     {
       "name": "Ginza Music Bar",
@@ -1444,5 +1453,5 @@
       "googleMapsUrl": null
     }
   ],
-  "version": "f135df4350519230520ff48360f568ef93fde9eb61d25ef4179a605ef3297061"
+  "version": "25df1ce3306e575423f0cccfbae172ff09e3fb9d32d539df792072a799768ed0"
 }
