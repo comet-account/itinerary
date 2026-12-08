@@ -415,76 +415,31 @@
       ]
     },
     {
-      "name": "Breakfast / coffee before Asakusa — optional Fuglen",
+      "name": "Flexible breakfast / coffee near Shiodome Italia-gai",
       "category": "food",
-      "address": "Asakusa, Taito City, Tokyo",
+      "address": "Near Mitsui Garden Hotel Shiodome Italia-gai, Higashi-shimbashi, Minato-ku, Tokyo",
       "googleMapsUrl": null,
       "startTime": "2027-02-05T08:30",
       "durationMinutes": 45,
-      "alternatives": [
-        {
-          "name": "Fuglen Asakusa",
-          "category": "food",
-          "address": "2-6-15 Asakusa, Taito-ku, Tokyo",
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Fuglen%20Asakusa%2C%202-6-15%20Asakusa%2C%20Taito-ku%2C%20Tokyo"
-        }
-      ]
-    },
-    {
-      "name": "Senso-ji",
-      "category": "activity",
-      "address": "2 Chome-3-1 Asakusa, Taito City, Tokyo 111-0032, Japan",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sens%C5%8D-ji%2C%202%20Chome-3-1%20Asakusa%2C%20Taito%20City%2C%20Tokyo%20111-0032%2C%20Japan&query_place_id=ChIJ8T1GpMGOGGARDYGSgpooDWw",
-      "startTime": "2027-02-05T09:30",
-      "durationMinutes": 75,
       "alternatives": []
     },
     {
-      "name": "Tokyo Curry Pan — Asakusa Kaminarimon",
-      "category": "food",
-      "address": "1 Chome-20-4 Asakusa, Taito City, Tokyo 111-0032, Japan",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Curry%20Pan%2C%201%20Chome-20-4%20Asakusa%2C%20Taito%20City%2C%20Tokyo%20111-0032%2C%20Japan&query_place_id=ChIJ-bpFMjyPGGARJmWLkj9sUXA",
+      "name": "Hotel area → Kappabashi travel buffer",
+      "category": "transit",
+      "address": "",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20area%20%E2%86%92%20Kappabashi%20travel%20buffer",
       "startTime": "2027-02-05T10:45",
-      "durationMinutes": 25,
+      "durationMinutes": 60,
       "alternatives": []
     },
     {
-      "name": "Asakusa matcha / tea stop: Suzukien or Maruzen Tea Roastery",
-      "category": "",
-      "address": "Asakusa, Taito City, Tokyo",
-      "googleMapsUrl": null,
-      "startTime": "2027-02-05T11:20",
-      "durationMinutes": 15,
-      "alternatives": [
-        {
-          "name": "Suzukien Asakusa matcha gelato",
-          "category": "",
-          "address": "3 Chome-4-3 Asakusa, Taito City, Tokyo 111-0032, Japan",
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Suzukien%20Asakusa%20matcha%20gelato%2C%203%20Chome-4-3%20Asakusa%2C%20Taito%20City%2C%20Tokyo%20111-0032%2C%20Japan&query_place_id=ChIJidgn3MGOGGARVSZF3Mq9vho"
-        },
-        {
-          "name": "MARUZEN Tea Roastery",
-          "category": "",
-          "address": "1 Chome-36-2 Asakusa, Taito City, Tokyo 111-0032, Japan",
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=MARUZEN%20Tea%20Roastery%2C%201%20Chome-36-2%20Asakusa%2C%20Taito%20City%2C%20Tokyo%20111-0032%2C%20Japan&query_place_id=ChIJWxZMD7-PGGARoNOeukwu1yA"
-        }
-      ]
-    },
-    {
-      "name": "Lunch: Asakusa / Kappabashi",
+      "name": "Flexible lunch near Kappabashi kitchenware shops",
       "category": "food",
-      "address": "Asakusa / Kappabashi, Taito City, Tokyo",
+      "address": "Kappabashi kitchenware district, Taito-ku, Tokyo",
       "googleMapsUrl": null,
       "startTime": "2027-02-05T11:45",
       "durationMinutes": 60,
-      "alternatives": [
-        {
-          "name": "LaVASARA Bettei",
-          "category": "food",
-          "address": "2 Chome-2-13 Asakusa, Taito City, Tokyo 111-0032, Japan",
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=LaVASARA%20CAFE%20%26%20GRILL%2C%202%20Chome-2-13%20Asakusa%2C%20Taito%20City%2C%20Tokyo%20111-0032%2C%20Japan&query_place_id=ChIJMTcoRsGOGGARvrSTuPYk49A"
-        }
-      ]
+      "alternatives": []
     },
     {
       "name": "KAMA-ASA — kitchen scissors",
@@ -1267,34 +1222,16 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=High%20Five%2C%20Japan%2C%20%E3%80%92104-0061%20Tokyo%2C%20Chuo%20City%2C%20Ginza%2C%205%20Chome%E2%88%924%E2%88%9215%20Efflore%20Ginza5%20Bldg%2C%20B1F&query_place_id=ChIJvbSR2e6LGGAR4Ihq9U2CsXQ"
     },
     {
-      "name": "Breakfast / coffee before Asakusa — optional Fuglen",
+      "name": "Flexible breakfast / coffee near Shiodome Italia-gai",
       "category": "food",
-      "address": "Asakusa, Taito City, Tokyo",
+      "address": "Near Mitsui Garden Hotel Shiodome Italia-gai, Higashi-shimbashi, Minato-ku, Tokyo",
       "googleMapsUrl": null
     },
     {
-      "name": "Fuglen Asakusa",
+      "name": "Flexible lunch near Kappabashi kitchenware shops",
       "category": "food",
-      "address": "2-6-15 Asakusa, Taito-ku, Tokyo",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Fuglen%20Asakusa%2C%202-6-15%20Asakusa%2C%20Taito-ku%2C%20Tokyo"
-    },
-    {
-      "name": "Tokyo Curry Pan — Asakusa Kaminarimon",
-      "category": "food",
-      "address": "1 Chome-20-4 Asakusa, Taito City, Tokyo 111-0032, Japan",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Curry%20Pan%2C%201%20Chome-20-4%20Asakusa%2C%20Taito%20City%2C%20Tokyo%20111-0032%2C%20Japan&query_place_id=ChIJ-bpFMjyPGGARJmWLkj9sUXA"
-    },
-    {
-      "name": "Lunch: Asakusa / Kappabashi",
-      "category": "food",
-      "address": "Asakusa / Kappabashi, Taito City, Tokyo",
+      "address": "Kappabashi kitchenware district, Taito-ku, Tokyo",
       "googleMapsUrl": null
-    },
-    {
-      "name": "LaVASARA Bettei",
-      "category": "food",
-      "address": "2 Chome-2-13 Asakusa, Taito City, Tokyo 111-0032, Japan",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=LaVASARA%20CAFE%20%26%20GRILL%2C%202%20Chome-2-13%20Asakusa%2C%20Taito%20City%2C%20Tokyo%20111-0032%2C%20Japan&query_place_id=ChIJMTcoRsGOGGARvrSTuPYk49A"
     },
     {
       "name": "Uogashi Nihon-Ichi — Atré Akihabara standing sushi",
@@ -1453,5 +1390,5 @@
       "googleMapsUrl": null
     }
   ],
-  "version": "25df1ce3306e575423f0cccfbae172ff09e3fb9d32d539df792072a799768ed0"
+  "version": "26a7d332a605d8f72b8356365c7f722f16bc96b1053f0fffbafc1cb3f33b0489"
 }
