@@ -558,10 +558,10 @@
       ]
     },
     {
-      "name": "AKIBA Cultures Theater — idol show target (lineup/time TBC)",
-      "category": "concert",
-      "address": "AKIBA Cultures ZONE B1F, 1-7-6 Sotokanda, Chiyoda-ku, Tokyo 101-0021, Japan",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=AKIBA%20Cultures%20Theater%20%E2%80%94%20idol%20show%20target%20%28lineup%2Ftime%20TBC%29%2C%20AKIBA%20Cultures%20ZONE%20B1F%2C%201-7-6%20Sotokanda%2C%20Chiyoda-ku%2C%20Tokyo%20101-0021%2C%20Japan",
+      "name": "Akihabara evening tour + concert — placeholder",
+      "category": "activity",
+      "address": "Akihabara, Chiyoda-ku, Tokyo; meeting point TBD",
+      "googleMapsUrl": null,
       "startTime": "2027-02-05T18:30",
       "durationMinutes": 180,
       "alternatives": []
@@ -1390,5 +1390,5 @@
       "googleMapsUrl": null
     }
   ],
-  "version": "26a7d332a605d8f72b8356365c7f722f16bc96b1053f0fffbafc1cb3f33b0489"
+  "version": "f9e1adc3589cdaf567673d1c3233fd6ab0aca49445af8eaeb07fbff687e3a7ad"
 }
