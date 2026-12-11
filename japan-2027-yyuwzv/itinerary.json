@@ -1,7 +1,7 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "name": "Japan 2027 — Tokyo + SCANDAL Mito",
-  "startDate": "2027-02-02",
+  "startDate": "2027-01-30",
   "endDate": "2027-02-08",
   "stops": [
     {
@@ -11,7 +11,11 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-02T08:30",
       "durationMinutes": 45,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Chicago O'Hare (ORD)",
@@ -20,7 +24,11 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-02T10:05",
       "durationMinutes": 55,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Lunch / airport meal + flexible gate coffee before long-haul flight",
@@ -29,7 +37,11 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-02T11:00",
       "durationMinutes": 45,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Chicago O'Hare (ORD)",
@@ -38,7 +50,11 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-02T13:05",
       "durationMinutes": 0,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "In-flight / arrival breakfast",
@@ -47,7 +63,11 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-03T08:30",
       "durationMinutes": 45,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "In-flight / arrival-day lunch",
@@ -56,7 +76,11 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-03T12:30",
       "durationMinutes": 45,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Tokyo Haneda Airport (HND)",
@@ -72,7 +96,11 @@
           "address": "Haneda Terminal 3 arrivals 2F, only if arriving T3; otherwise hotel area",
           "googleMapsUrl": null
         }
-      ]
+      ],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Haneda → Mitsui Garden Hotel Shiodome Italia-gai transfer",
@@ -81,7 +109,11 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Haneda%20%E2%86%92%20Mitsui%20Garden%20Hotel%20Shiodome%20Italia-gai%20transfer%2C%20Tokyo%2C%20Japan",
       "startTime": "2027-02-03T19:00",
       "durationMinutes": 60,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Mitsui Garden Hotel Shiodome Italia-gai",
@@ -90,7 +122,11 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mitsui%20Garden%20Hotel%20Shiodome%20Italia-gai%2C%202-14-24%20Higashi-shimbashi%2C%20Minato-ku%2C%20Tokyo%20105-0021%2C%20Japan",
       "startTime": "2027-02-03T20:00",
       "durationMinutes": 30,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Mitsui Garden Hotel Shiodome Italia-gai → Shinjuku transfer",
@@ -99,7 +135,11 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mitsui%20Garden%20Hotel%20Shiodome%20Italia-gai%20%E2%86%92%20Shinjuku%20transfer%2C%20Tokyo%2C%20Japan",
       "startTime": "2027-02-03T20:30",
       "durationMinutes": 45,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Nichinichi Shinjuku (日日 新宿本店)",
@@ -139,7 +179,11 @@
           "address": "Tokyo Station Ichibangai 2F, Tokyo Gourmet Zone, 1-9-1 Marunouchi, Chiyoda City, Tokyo",
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sakaba%20Sinatra%20Tokyo%2C%20Tokyo%20Station%20Ichibangai%202F%2C%20Tokyo%20Gourmet%20Zone%2C%201-9-1%20Marunouchi%2C%20Chiyoda%20City%2C%20Tokyo&query_place_id=ChIJ-8s8zDKLGGARXyxpPsdLOzE"
         }
-      ]
+      ],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "bar plastic model",
@@ -173,7 +217,11 @@
           "address": "1-1-8 Kabukicho, Akarui Hanazono 1st Street 2F, Shinjuku, Tokyo",
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=TOTO+Bar&query_place_id=ChIJbaJpBACNGGARHDoFEARPEAU"
         }
-      ]
+      ],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Tsukiji Outer Market",
@@ -182,7 +230,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Fish%20Market%20Tsukiji%20Outer%20Market%2C%20Japan%2C%20%E3%80%92104-0045%20Tokyo%2C%20Chuo%20City%2C%20Tsukiji%2C%204%20Chome%20%E3%81%8A%E3%82%88%E3%81%B3%EF%BC%96%E4%B8%81%E7%9B%AE%E4%B8%80%E9%83%A8&query_place_id=ChIJW2cLzSGLGGARXAKXv6EkbqI",
       "startTime": "2027-02-04T08:45",
       "durationMinutes": 15,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Maguroya Kurogin · Tsukiji Honten",
@@ -198,7 +254,15 @@
           "address": "4-13-8 Tsukiji, Solasia Building 1F, Chuo-ku, Tokyo",
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=SeaGen%20%E6%B5%B7%E7%8E%84%20%E2%80%94%20another-day%20candidate%20only&query_place_id=ChIJ1x_6sReLGGARAzSUSIFloxs"
         }
-      ]
+      ],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Tsukiji Yamacho",
@@ -207,7 +271,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsukiji+Yamacho&query_place_id=ChIJpYBA196LGGARHJnwxaxGNKg",
       "startTime": "2027-02-04T09:35",
       "durationMinutes": 10,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Yonemoto Coffee Honten",
@@ -223,7 +295,15 @@
           "address": "Japan, 〒104-0045 Tokyo, Chuo City, Tsukiji, 4 Chome−10−14 丸禎ビル1F",
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kakigoya%2C%20Japan%2C%20%E3%80%92104-0045%20Tokyo%2C%20Chuo%20City%2C%20Tsukiji%2C%204%20Chome%E2%88%9210%E2%88%9214%20%E4%B8%B8%E7%A6%8E%E3%83%93%E3%83%AB1F&query_place_id=ChIJ8c4X2d6LGGARjNJLJz1lAHg"
         }
-      ]
+      ],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Nishikawa Nihonbashi / Tokyo area store",
@@ -232,7 +312,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nihonbashi%20Nishikawa%2C%20Japan%2C%20%E3%80%92103-0027%20Tokyo%2C%20Chuo%20City%2C%20Nihonbashi%2C%201%20Chome%E2%88%924%E2%88%921%20%E4%B8%80%E4%B8%81%E7%9B%AE%E4%B8%89%E4%BA%95%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%20%E5%9C%B0%E4%B8%8B%201%E9%9A%8E&query_place_id=ChIJNWzsRVaJGGARwO8NgCafp04",
       "startTime": "2027-02-04T10:15",
       "durationMinutes": 45,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Nishikawa Nihonbashi / Tokyo area store",
@@ -241,7 +329,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nihonbashi%20Nishikawa%2C%20Japan%2C%20%E3%80%92103-0027%20Tokyo%2C%20Chuo%20City%2C%20Nihonbashi%2C%201%20Chome%E2%88%924%E2%88%921%20%E4%B8%80%E4%B8%81%E7%9B%AE%E4%B8%89%E4%BA%95%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%20%E5%9C%B0%E4%B8%8B%201%E9%9A%8E&query_place_id=ChIJNWzsRVaJGGARwO8NgCafp04",
       "startTime": "2027-02-04T11:00",
       "durationMinutes": 120,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Nihonbashi → Ginza lunch transfer",
@@ -250,7 +346,15 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-04T13:00",
       "durationMinutes": 30,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Old Delhi",
@@ -290,7 +394,15 @@
           "address": "Ginza Premier Building 2F, 1-8-2 Ginza, Chuo City, Tokyo 104-0061",
           "googleMapsUrl": "https://maps.app.goo.gl/XvfRsPt95WFPcBFQ9"
         }
-      ]
+      ],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Ginza → teamLab transfer / entry buffer",
@@ -299,7 +411,15 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-04T14:00",
       "durationMinutes": 45,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "備前焼ギャラリー夢幻庵 銀座店 / Bizen-yaki Gallery Mugen-an Ginza — CLOSED THURSDAY / needs rescheduling",
@@ -308,7 +428,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=%E5%82%99%E5%89%8D%E7%84%BC%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%AA%E3%83%BC%E5%A4%A2%E5%B9%BB%E5%BA%B5%E9%8A%80%E5%BA%A7%E5%BA%97%2C%20Japan%2C%20%E3%80%92104-0061%20Tokyo%2C%20Chuo%20City%2C%20Ginza%2C%205%20Chome%E2%88%926%E2%88%9210%20%E3%83%9F%E3%83%A4%E3%82%B3%E3%83%93%E3%83%AB%20%EF%BC%92F%20Ginza5-6-10%20MIYAKO%20Buildg.%20Chuo-ku%2C%20TOKYO&query_place_id=ChIJq0AZG-2LGGARSvZXcQo-x5c",
       "startTime": "2027-02-04T14:25",
       "durationMinutes": 0,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "teamLab Borderless Azabudai Hills",
@@ -317,7 +445,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=teamLab%20Borderless%3A%20MORI%20Building%20DIGITAL%20ART%20MUSEUM%2C%20Japan%2C%20%E3%80%92106-0041%20Tokyo%2C%20Minato%20City%2C%20Toranomon%2C%205%20Chome%E2%88%92%EF%BC%99%20Azabudai%20Hills%20Garden%20Plaza%20B%2C%20B1&query_place_id=ChIJQ5Sa1PqJGGARUSaNKKOrMVg",
       "startTime": "2027-02-04T14:45",
       "durationMinutes": 135,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Shibakoen + Children’s Peace Tower",
@@ -326,7 +462,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Shibakoen%20%2B%20Children%E2%80%99s%20Peace%20Tower%2C%20Tokyo%2C%20Japan%20%E2%80%94%20exact%20fan-map%20photo%20pin",
       "startTime": "2027-02-04T17:00",
       "durationMinutes": 0,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Azabudai Hills → Ginza dinner transfer / arrival buffer",
@@ -335,7 +479,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Azabudai%20Hills%20%E2%86%92%20Ginza%20dinner%20transfer%20%2F%20arrival%20buffer",
       "startTime": "2027-02-04T17:00",
       "durationMinutes": 45,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Ginza Katsukami 2 — tonkatsu tasting course",
@@ -387,7 +539,15 @@
           "address": "2-13-9 Nishishinbashi, Minato City, Tokyo 105-0003",
           "googleMapsUrl": "https://maps.app.goo.gl/41aosXJQQQhY3REF6"
         }
-      ]
+      ],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "talkative at Barneys New York Ginza — optional jewelry browse",
@@ -396,7 +556,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Barneys%20New%20York%20Ginza%20Store%2C%20Kojun%20Building%2C%206-8-7%20Ginza%2C%20Chuo-ku%2C%20Tokyo%20104-0061%2C%20Japan",
       "startTime": "2027-02-04T19:30",
       "durationMinutes": 20,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Ginza Music Bar",
@@ -412,7 +580,15 @@
           "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 5 Chome−4−15 Efflore Ginza5 Bldg, B1F",
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=High%20Five%2C%20Japan%2C%20%E3%80%92104-0061%20Tokyo%2C%20Chuo%20City%2C%20Ginza%2C%205%20Chome%E2%88%924%E2%88%9215%20Efflore%20Ginza5%20Bldg%2C%20B1F&query_place_id=ChIJvbSR2e6LGGAR4Ihq9U2CsXQ"
         }
-      ]
+      ],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Flexible breakfast / coffee near Shiodome Italia-gai",
@@ -421,7 +597,15 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-05T08:30",
       "durationMinutes": 45,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Hotel area → Kappabashi travel buffer",
@@ -430,7 +614,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20area%20%E2%86%92%20Kappabashi%20travel%20buffer",
       "startTime": "2027-02-05T10:45",
       "durationMinutes": 60,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Flexible lunch near Kappabashi kitchenware shops",
@@ -439,7 +631,15 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-05T11:45",
       "durationMinutes": 60,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "KAMA-ASA — kitchen scissors",
@@ -448,7 +648,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kama-Asa&query_place_id=ChIJExS-5JWOGGAR517q04djH-4",
       "startTime": "2027-02-05T13:00",
       "durationMinutes": 30,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Tokyo Biken",
@@ -470,7 +678,15 @@
           "address": "Japan, 〒111-0036 Tokyo, Taito City, Matsugaya, 3 Chome−1−14 坂東ビル 1階",
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sato%20Sample%2C%20Japan%2C%20%E3%80%92111-0036%20Tokyo%2C%20Taito%20City%2C%20Matsugaya%2C%203%20Chome%E2%88%921%E2%88%9214%20%E5%9D%82%E6%9D%B1%E3%83%93%E3%83%AB%201%E9%9A%8E&query_place_id=ChIJawxQe_CPGGARuD8NQPlkLm8"
         }
-      ]
+      ],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Uogashi Nihon-Ichi — Atré Akihabara standing sushi",
@@ -479,7 +695,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Uogashi%20Nihonichi%2C%201%20Chome-17-6%20Sotokanda%2C%20Chiyoda%20City%2C%20Tokyo%20101-0021%2C%20Japan&query_place_id=ChIJbwVn96eOGGARkXzSrjKfZOU",
       "startTime": "2027-02-05T15:00",
       "durationMinutes": 25,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Dobondobondo no Theme — Akihabara",
@@ -488,7 +712,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Dobondobondo%20no%20Theme%20%E2%80%94%20Akihabara%2C%20Tokyo%2C%20Japan%20%E2%80%94%20exact%20fan-map%20photo%20pin",
       "startTime": "2027-02-05T15:25",
       "durationMinutes": 10,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Mandarake Complex",
@@ -497,7 +729,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mandarake%20Complex%2C%203-11-12%20Sotokanda%2C%20Chiyoda-ku%2C%20Tokyo%20101-0021%2C%20Japan",
       "startTime": "2027-02-05T15:35",
       "durationMinutes": 45,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Melonbooks Akihabara Store 1 — doujinshi browsing",
@@ -506,7 +746,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Melonbooks%20Akihabara%20Store%201%20%E2%80%94%20doujinshi%20browsing%2C%20Hirose%20Building%20B1F%2C%201-10-5%20Sotokanda%2C%20Chiyoda-ku%2C%20Tokyo%2C%20Japan",
       "startTime": "2027-02-05T16:30",
       "durationMinutes": 30,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Akihabara Electric Town",
@@ -515,7 +763,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Akihabara%20Electric%20Town%2C%201%20Chome-12%20Sotokanda%2C%20Chiyoda%20City%2C%20Tokyo%20101-0021%2C%20Japan&query_place_id=ChIJZzSYoB2MGGARfBcicn7sx28",
       "startTime": "2027-02-05T17:00",
       "durationMinutes": 30,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Akihabara tonkatsu Japanese curry dinner / arcades buffer",
@@ -555,7 +811,15 @@
           "address": "ecute Akihabara, 1-17-6 Sotokanda, Chiyoda-ku, Tokyo; outside JR Electric Town ticket gate",
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=T%E2%80%99s%20Tantan%20%E2%80%94%20ecute%20Akihabara%20%28outside%20JR%20gates%29%2C%20ecute%20Akihabara%2C%201-17-6%20Sotokanda%2C%20Chiyoda-ku%2C%20Tokyo%3B%20outside%20JR%20Electric%20Town%20ticket%20gate"
         }
-      ]
+      ],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Akihabara evening tour + concert — placeholder",
@@ -564,7 +828,15 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-05T18:30",
       "durationMinutes": 180,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Slow breakfast near hotel before Mito day trip",
@@ -573,7 +845,11 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-06T07:00",
       "durationMinutes": 30,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Hotel → Tokyo Station / platform buffer",
@@ -582,7 +858,11 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-06T07:30",
       "durationMinutes": 30,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Morning train Tokyo → Mito",
@@ -591,7 +871,11 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-06T08:00",
       "durationMinutes": 120,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Mito Station → Kairakuen bus / walking buffer",
@@ -600,7 +884,11 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-06T10:00",
       "durationMinutes": 45,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Kairakuen Garden / 偕楽園",
@@ -609,7 +897,11 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kairakuen%2C%201%20Chome-3-3%20Tokiwacho%2C%20Mito%2C%20Ibaraki%20310-0033%2C%20Japan&query_place_id=ChIJt43VZ0IkImARkblBKJUzdh0",
       "startTime": "2027-02-06T10:45",
       "durationMinutes": 90,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Kairakuen → Nuriya lunch transfer",
@@ -618,7 +910,11 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-06T12:15",
       "durationMinutes": 30,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Nuriya Izumicho Odori (ぬりや) — eel lunch",
@@ -627,7 +923,11 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nuriya%20Izumicho%20Odori%20%28%E3%81%AC%E3%82%8A%E3%82%84%29%20%E2%80%94%20eel%20lunch%2C%20Nuriya%20Izumicho%20Odori%2C%20Izumicho%2C%20Mito%2C%20Ibaraki%2C%20Japan",
       "startTime": "2027-02-06T12:45",
       "durationMinutes": 75,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Mito station / lockers / venue-area buffer — optional Saza coffee around 14:30",
@@ -643,7 +943,11 @@
           "address": "Excel Minami 3F, 1-7-31 Miyamachi, Mito, Ibaraki",
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Saza%20Coffee%20%E2%80%94%20Mito%20Station%2C%20Excel%20Minami%203F%2C%201-7-31%20Miyamachi%2C%20Mito%2C%20Ibaraki"
         }
-      ]
+      ],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Mito pre-show food / snack",
@@ -652,7 +956,11 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-06T15:45",
       "durationMinutes": 45,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Mito LIGHT HOUSE",
@@ -661,7 +969,11 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=LIGHT%20HOUSE%2C%203%20Chome-3-28%20Minamimachi%2C%20Mito%2C%20Ibaraki%20310-0021%2C%20Japan&query_place_id=ChIJEfVi-FEkImARYaQBoKgEerU",
       "startTime": "2027-02-06T17:00",
       "durationMinutes": 210,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Return train Mito → Tokyo",
@@ -670,7 +982,11 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-06T21:00",
       "durationMinutes": 120,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Post-concert late snack / decompression",
@@ -679,7 +995,11 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-06T23:15",
       "durationMinutes": 45,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Meiji Jingu morning",
@@ -688,7 +1008,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Meiji%20Jingu%2C%201-1%20Yoyogikamizonocho%2C%20Shibuya%2C%20Tokyo%20151-8557%2C%20Japan&query_place_id=ChIJ5SZMmreMGGARcz8QSTiJyo8",
       "startTime": "2027-02-07T09:15",
       "durationMinutes": 90,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Omotesando coffee / tea stop: Koffee Mameya or CHAVATY",
@@ -710,7 +1038,15 @@
           "address": "Japan, 〒150-0001 Tokyo, Shibuya, Jingumae, 4 Chome−6−9 南原宿ビル １階",
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=CHAVATY%20Omotesando%2C%20Japan%2C%20%E3%80%92150-0001%20Tokyo%2C%20Shibuya%2C%20Jingumae%2C%204%20Chome%E2%88%926%E2%88%929%20%E5%8D%97%E5%8E%9F%E5%AE%BF%E3%83%93%E3%83%AB%20%EF%BC%91%E9%9A%8E&query_place_id=ChIJZ8U4SciNGGAR_ubaufBvGvk"
         }
-      ]
+      ],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "First Arrows Tokyo / Harajuku",
@@ -719,7 +1055,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=FIRST%20ARROW%27S%2C%204%20Chome-31-4%20Jingumae%2C%20Shibuya%2C%20Tokyo%20150-0001%2C%20Japan&query_place_id=ChIJ270_f6SMGGAR4AbAdRbcXBU",
       "startTime": "2027-02-07T12:00",
       "durationMinutes": 60,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "AFURI Harajuku",
@@ -735,7 +1079,15 @@
           "address": "5-1-6 Jingumae, Il Palazzino Omotesando 1F, Shibuya-ku, Tokyo",
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kaiten%20Sushi%20Ginza%20Onodera%20HONTEN%20%E2%80%94%20Omotesando&query_place_id=ChIJyZOxItGNGGARWwp9_I4dZDA"
         }
-      ]
+      ],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Jingumae — flexible browsing / break",
@@ -757,7 +1109,15 @@
           "address": "4-9-13 Jingumae, Minagawa Village #5, Shibuya-ku, Tokyo",
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=HIGUMA%20Doughnuts%20%C3%97%20Coffee%20Wrights%20Omotesando&query_place_id=ChIJB4nX_beNGGARcvfg36ImbP8"
         }
-      ]
+      ],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Iyoshi Cola — Shibuya Jingumae",
@@ -773,7 +1133,15 @@
           "address": "Tokyo, Japan — exact fan-map photo pin",
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Departure%20%E2%80%94%20HARUNA%2C%20Tokyo%2C%20Japan%20%E2%80%94%20exact%20fan-map%20photo%20pin"
         }
-      ]
+      ],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Take Me Out — Regular Edition",
@@ -782,7 +1150,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Take%20Me%20Out%20%E2%80%94%20Regular%20Edition%2C%20Tokyo%2C%20Japan%20%E2%80%94%20exact%20fan-map%20photo%20pin",
       "startTime": "2027-02-07T15:45",
       "durationMinutes": 5,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Take Me Out — Limited Edition B",
@@ -791,7 +1167,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Take%20Me%20Out%20%E2%80%94%20Limited%20Edition%20B%2C%20Tokyo%2C%20Japan%20%E2%80%94%20exact%20fan-map%20photo%20pin",
       "startTime": "2027-02-07T15:55",
       "durationMinutes": 5,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Take Me Out — Limited Edition A / Pia",
@@ -800,7 +1184,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Take%20Me%20Out%20%E2%80%94%20Limited%20Edition%20A%20%2F%20Pia%2C%20Tokyo%2C%20Japan%20%E2%80%94%20exact%20fan-map%20photo%20pin",
       "startTime": "2027-02-07T16:05",
       "durationMinutes": 5,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Nintendo TOKYO at Shibuya PARCO",
@@ -809,7 +1201,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nintendo%20Tokyo%20Shibuya%20Japan%2C%20Japan%2C%20%E3%80%92150-0042%20Tokyo%2C%20Shibuya%2C%20Udagawacho%2C%2015%E2%88%921%20%E6%B8%8B%E8%B0%B7PARCO%206F&query_place_id=ChIJ7Su1FK6NGGARAr7UK5NjmMo",
       "startTime": "2027-02-07T16:20",
       "durationMinutes": 60,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Daikanyama Tsutaya Books — Mirumi hunt (stock unconfirmed)",
@@ -818,7 +1218,15 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Daikanyama%20Tsutaya%20Books%20%E2%80%94%20Mirumi%20hunt%20%28stock%20unconfirmed%29%2C%2017-5%20Sarugakucho%2C%20Shibuya-ku%2C%20Tokyo%20150-0033%2C%20Japan",
       "startTime": "2027-02-07T17:25",
       "durationMinutes": 80,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Shibuya dinner / izakaya flex",
@@ -834,7 +1242,15 @@
           "address": "7 Arakicho, Shinjuku City, Tokyo 160-0007, Japan",
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Yakitori%20Sei%2C%207%20Arakicho%2C%20Shinjuku%20City%2C%20Tokyo%20160-0007%2C%20Japan&query_place_id=ChIJy0F1EK-7JhURwrujSgOCWIE"
         }
-      ]
+      ],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Shibuya → Shinjuku bar-tour transfer / meeting buffer",
@@ -843,7 +1259,15 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-07T19:30",
       "durationMinutes": 60,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Final-night bar tour placeholder",
@@ -852,7 +1276,15 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-07T20:30",
       "durationMinutes": 150,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Post-concert late snack / decompression",
@@ -874,7 +1306,15 @@
           "address": "Japan, 〒160-0021 Tokyo, Shinjuku City, Kabukicho, 1 Chome−1−10 2階",
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Sugoi%20Niboshi%20Ramen%20Nagi%20Shinjuku%20Goldengai%20Honkan%2C%20Japan%2C%20%E3%80%92160-0021%20Tokyo%2C%20Shinjuku%20City%2C%20Kabukicho%2C%201%20Chome%E2%88%921%E2%88%9210%202%E9%9A%8E&query_place_id=ChIJAxKeZNmMGGARQ4EOGHqSdIg"
         }
-      ]
+      ],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Breakfast near Mitsui Garden Hotel Nihonbashi Premier",
@@ -883,7 +1323,11 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-08T08:00",
       "durationMinutes": 45,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Mitsui Garden Hotel Shiodome Italia-gai",
@@ -892,7 +1336,11 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mitsui%20Garden%20Hotel%20Shiodome%20Italia-gai%2C%202-14-24%20Higashi-shimbashi%2C%20Minato-ku%2C%20Tokyo%20105-0021%2C%20Japan",
       "startTime": "2027-02-08T08:45",
       "durationMinutes": 15,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Hotel → Ueno transfer",
@@ -901,7 +1349,11 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20%E2%86%92%20Ueno%20transfer%2C%20Tokyo%2C%20Japan",
       "startTime": "2027-02-08T09:00",
       "durationMinutes": 30,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Ueno Toshogu Peony Garden",
@@ -910,7 +1362,11 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ueno%20Toshogu%20Shrine%20Peony%20Garden%2C%209-88%20Uenokoen%2C%20Taito%20City%2C%20Tokyo%20110-0007%2C%20Japan&query_place_id=ChIJAQC06SeMGGAR1OplI5VNONo",
       "startTime": "2027-02-08T09:30",
       "durationMinutes": 60,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Ueno → hotel return",
@@ -919,7 +1375,11 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ueno%20%E2%86%92%20hotel%20return%2C%20Tokyo%2C%20Japan",
       "startTime": "2027-02-08T10:30",
       "durationMinutes": 45,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Kaban Kobo Yamamoto Ginza — leather randoseru",
@@ -928,7 +1388,11 @@
       "googleMapsUrl": "https://maps.app.goo.gl/nn976JtkrDBVfJwF7",
       "startTime": "2027-02-08T11:15",
       "durationMinutes": 20,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Ginza Itoya — stationery flagship",
@@ -956,7 +1420,11 @@
           "address": "Japan, 〒104-0061 Tokyo, Chuo City, Ginza, 7 Chome−6−4 GINZA7BLDG 1階",
           "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Ginza%20Tsuboyaki-imo%2C%20Japan%2C%20%E3%80%92104-0061%20Tokyo%2C%20Chuo%20City%2C%20Ginza%2C%207%20Chome%E2%88%926%E2%88%924%20GINZA7BLDG%201%E9%9A%8E&query_place_id=ChIJF19JGTyLGGARFwwVTCJksP8"
         }
-      ]
+      ],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Departure-day lunch near Nihonbashi / Tokyo Station + optional coffee",
@@ -965,7 +1433,11 @@
       "googleMapsUrl": null,
       "startTime": "2027-02-08T12:00",
       "durationMinutes": 60,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Mitsui Garden Hotel Shiodome Italia-gai",
@@ -974,7 +1446,11 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mitsui%20Garden%20Hotel%20Shiodome%20Italia-gai%2C%202-14-24%20Higashi-shimbashi%2C%20Minato-ku%2C%20Tokyo%20105-0021%2C%20Japan",
       "startTime": "2027-02-08T13:30",
       "durationMinutes": 30,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Hotel → Haneda airport transfer",
@@ -983,7 +1459,11 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Hotel%20%E2%86%92%20Haneda%20airport%20transfer%2C%20Tokyo%2C%20Japan",
       "startTime": "2027-02-08T14:00",
       "durationMinutes": 80,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Tokyo Haneda Airport (HND)",
@@ -992,7 +1472,11 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Haneda%20Airport%20%28HND%29%2C%20Haneda%20Airport%2C%20Ota%20City%2C%20Tokyo%2C%20Japan",
       "startTime": "2027-02-08T15:20",
       "durationMinutes": 180,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     },
     {
       "name": "Tokyo Haneda Airport (HND)",
@@ -1001,7 +1485,11 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tokyo%20Haneda%20Airport%20%28HND%29%2C%20Haneda%20Airport%2C%20Ota%20City%2C%20Tokyo%2C%20Japan",
       "startTime": "2027-02-08T18:20",
       "durationMinutes": 0,
-      "alternatives": []
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
     }
   ],
   "restaurants": [
@@ -1390,5 +1878,197 @@
       "googleMapsUrl": null
     }
   ],
-  "version": "f9e1adc3589cdaf567673d1c3233fd6ab0aca49445af8eaeb07fbff687e3a7ad"
+  "groupPlan": {
+    "version": 1,
+    "travelers": [
+      {
+        "id": "james",
+        "name": "James"
+      },
+      {
+        "id": "dave",
+        "name": "Dave"
+      },
+      {
+        "id": "guni",
+        "name": "Guni"
+      },
+      {
+        "id": "dan",
+        "name": "Dan"
+      },
+      {
+        "id": "con",
+        "name": "Con"
+      }
+    ],
+    "attendancePolicy": "Core group plan; attendance and ticket quantities must be verified per stop.",
+    "arrivalGroups": [
+      {
+        "participants": [
+          "dave",
+          "guni"
+        ],
+        "departureDate": "2027-01-30",
+        "arrivalDate": "2027-01-31"
+      },
+      {
+        "participants": [
+          "dan",
+          "con"
+        ],
+        "departureDate": "2027-02-01",
+        "arrivalDate": "2027-02-02"
+      },
+      {
+        "participants": [
+          "james"
+        ],
+        "departureDate": "2027-02-02",
+        "arrivalDate": "2027-02-03"
+      }
+    ],
+    "milestones": [
+      {
+        "date": "2027-01-30",
+        "kind": "depart-chicago",
+        "participants": [
+          "dave",
+          "guni"
+        ],
+        "timePrecision": "date-only",
+        "title": "Depart Chicago — flight number and times TBD"
+      },
+      {
+        "date": "2027-01-31",
+        "kind": "arrive-japan",
+        "participants": [
+          "dave",
+          "guni"
+        ],
+        "timePrecision": "date-only",
+        "title": "Arrive Japan — airport and flight times TBD"
+      },
+      {
+        "date": "2027-02-01",
+        "kind": "depart-home",
+        "participants": [
+          "dan",
+          "con"
+        ],
+        "timePrecision": "date-only",
+        "title": "Departure day — flight number and times TBD"
+      },
+      {
+        "date": "2027-02-02",
+        "kind": "arrive-japan",
+        "participants": [
+          "dan",
+          "con"
+        ],
+        "timePrecision": "date-only",
+        "title": "Arrive Japan — airport and flight times TBD"
+      },
+      {
+        "date": "2027-01-31",
+        "kind": "richmond-stay",
+        "participants": [
+          "dave",
+          "guni"
+        ],
+        "timePrecision": "date-only",
+        "title": "Richmond Hotel Premier Asakusa International · Jan 31–Feb 2 stay"
+      },
+      {
+        "date": "2027-02-01",
+        "kind": "richmond-stay",
+        "participants": [
+          "dave",
+          "guni"
+        ],
+        "timePrecision": "date-only",
+        "title": "Richmond Hotel Premier Asakusa International · Jan 31–Feb 2 stay"
+      },
+      {
+        "date": "2027-02-02",
+        "kind": "richmond-checkout",
+        "participants": [
+          "dave",
+          "guni"
+        ],
+        "timePrecision": "date-only",
+        "title": "Check out of Richmond Hotel Premier Asakusa International"
+      },
+      {
+        "date": "2027-02-02",
+        "kind": "shiodome-base",
+        "participants": [
+          "dave",
+          "guni",
+          "dan",
+          "con"
+        ],
+        "timePrecision": "date-only",
+        "title": "From Feb 2 · Mitsui Garden Hotel Shiodome Italia-gai base",
+        "venue": {
+          "name": "Mitsui Garden Hotel Shiodome Italia-gai",
+          "category": "accommodation",
+          "address": "2-14-24 Higashi-shimbashi, Minato-ku, Tokyo 105-0021, Japan",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mitsui%20Garden%20Hotel%20Shiodome%20Italia-gai%2C%202-14-24%20Higashi-shimbashi%2C%20Minato-ku%2C%20Tokyo%20105-0021%2C%20Japan"
+        }
+      },
+      {
+        "date": "2027-02-03",
+        "kind": "nakano-tentative",
+        "participants": [
+          "dan"
+        ],
+        "timePrecision": "date-only",
+        "title": "Tentative daytime · Nakano Broadway for Dan only; others may join, not confirmed"
+      },
+      {
+        "date": "2027-02-03",
+        "kind": "friends-flexible",
+        "participants": [
+          "dave",
+          "guni",
+          "con"
+        ],
+        "timePrecision": "date-only",
+        "title": "Tokyo daytime flexible · plans TBD; Nakano participation not confirmed"
+      },
+      {
+        "date": "2027-02-03",
+        "kind": "conditional-rejoin",
+        "participants": [
+          "james",
+          "dave",
+          "guni",
+          "dan",
+          "con"
+        ],
+        "timePrecision": "date-only",
+        "title": "Evening · return to hotel / rejoin, conditional on James’s actual arrival",
+        "venue": {
+          "name": "Mitsui Garden Hotel Shiodome Italia-gai",
+          "category": "accommodation",
+          "address": "2-14-24 Higashi-shimbashi, Minato-ku, Tokyo 105-0021, Japan",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mitsui%20Garden%20Hotel%20Shiodome%20Italia-gai%2C%202-14-24%20Higashi-shimbashi%2C%20Minato-ku%2C%20Tokyo%20105-0021%2C%20Japan"
+        }
+      },
+      {
+        "date": "2027-02-06",
+        "kind": "kamakura-day-trip",
+        "participants": [
+          "dave",
+          "guni",
+          "dan",
+          "con"
+        ],
+        "timePrecision": "date-only",
+        "title": "Kamakura day trip · Dave, Guni, Dan + Con · route and times TBD"
+      }
+    ]
+  },
+  "version": "70040523209d95fa8f65cc393d99a5c96d7275e6febe3c5cba2fa5bdf86aef2d"
 }

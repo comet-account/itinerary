@@ -1,0 +1,338 @@
+--- a/scripts/export_share.py
++++ b/scripts/export_share.py
+@@ -256,7 +256,8 @@
+         time = time_label(visit.get("startTime", ""), visit.get("durationMinutes"))
+         activity = visit.get("activity") or place.get("category", "Stop").title()
+         name = place.get("name", "Unknown place")
+-        lines.append(f"- {time}: {activity} — {name}")
++        who = (" [" + group_names(group_participants(visit, default=True)) + "]") if public_group_plan(trip, {}) is not None else ""
++        lines.append(f"- {time}{who}: {activity} — {name}")
+         address = loc.get("address")
+         if address:
+             lines.append(f"  Address: {address}")
+@@ -266,6 +267,13 @@
+         labels = [str(label) for label in place.get("labels", []) if str(label).lower() not in PRIVATE_LABELS]
+         if labels:
+             lines.append(f"  Tags: {', '.join(labels)}")
++    plan = public_group_plan(trip, {})
++    if plan:
++        allowed_days = trip.get("_textDays")
++        lines.extend(["", "Group context · date-only, not timed stops", plan["attendancePolicy"]])
++        for event in plan["milestones"]:
++            if allowed_days is None or event["date"] in allowed_days:
++                lines.append(f"- {event['date']} · {group_names(event['participants'])}: {event['title']}")
+     return "\n".join(lines).strip() + "\n"
+ 
+ 
+@@ -333,12 +341,98 @@
+     }
+ 
+ 
++# Group plans are a typed, curated public vocabulary, never a notes passthrough.
++GROUP_NAMES = {"james": "James", "dave": "Dave", "guni": "Guni", "dan": "Dan", "con": "Con"}
++GROUP_KINDS = {
++    "depart-chicago": "Depart Chicago — flight number and times TBD",
++    "depart-home": "Departure day — flight number and times TBD",
++    "arrive-japan": "Arrive Japan — airport and flight times TBD",
++    "richmond-stay": "Richmond Hotel Premier Asakusa International · Jan 31–Feb 2 stay",
++    "richmond-checkout": "Check out of Richmond Hotel Premier Asakusa International",
++    "shiodome-base": "From Feb 2 · Mitsui Garden Hotel Shiodome Italia-gai base",
++    "nakano-tentative": "Tentative daytime · Nakano Broadway for Dan only; others may join, not confirmed",
++    "friends-flexible": "Tokyo daytime flexible · plans TBD; Nakano participation not confirmed",
++    "conditional-rejoin": "Evening · return to hotel / rejoin, conditional on James’s actual arrival",
++    "kamakura-day-trip": "Kamakura day trip · Dave, Guni, Dan + Con · route and times TBD",
++}
++
++
++def group_participants(record: dict[str, Any], *, default: bool = False) -> list[str]:
++    raw = record.get("participants", list(GROUP_NAMES) if default else [])
++    return [key for key in GROUP_NAMES if isinstance(raw, list) and key in raw]
++
++
++def public_group_plan(trip: dict[str, Any], places: dict[str, Any]) -> dict[str, Any] | None:
++    plan = trip.get("groupPlan")
++    if not isinstance(plan, dict) or json_is_excluded(plan):
++        return None
++    milestones = []
++    for event in plan.get("milestones", []):
++        if not isinstance(event, dict) or json_is_excluded(event):
++            continue
++        kind, date = event.get("kind"), event.get("date")
++        participants = group_participants(event)
++        if not isinstance(kind, str) or kind not in GROUP_KINDS or not isinstance(date, str) or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", date) or not participants:
++            continue
++        try:
++            dt.date.fromisoformat(date)
++        except ValueError:
++            continue
++        if not trip.get("startDate", "") <= date <= trip.get("endDate", ""):
++            continue
++        ref = event.get("placeRef")
++        venue = places.get(ref) if isinstance(ref, str) else None
++        if venue and json_is_excluded(venue):
++            continue
++        item = {"date": date, "kind": kind, "participants": participants,
++                "timePrecision": "date-only", "title": GROUP_KINDS[kind]}
++        if venue:
++            item["venue"] = json_venue(venue)
++        milestones.append(item)
++    arrivals = []
++    for arrival in plan.get("arrivalGroups", []):
++        if not isinstance(arrival, dict) or json_is_excluded(arrival):
++            continue
++        participants = group_participants(arrival)
++        dates = [arrival.get(key) for key in ("departureDate", "arrivalDate")]
++        try:
++            if not participants or not all(isinstance(value, str) and re.fullmatch(r"\d{4}-\d{2}-\d{2}", value) and dt.date.fromisoformat(value) for value in dates):
++                continue
++        except ValueError:
++            continue
++        departure_date, arrival_date = dates
++        if not isinstance(departure_date, str) or not isinstance(arrival_date, str):
++            continue
++        if not trip.get("startDate", "") <= departure_date <= arrival_date <= trip.get("endDate", ""):
++            continue
++        arrivals.append({"participants": participants, "departureDate": departure_date, "arrivalDate": arrival_date})
++    return {"version": 1, "travelers": [{"id": key, "name": name} for key, name in GROUP_NAMES.items()],
++            "attendancePolicy": "Core group plan; attendance and ticket quantities must be verified per stop.",
++            "arrivalGroups": arrivals, "milestones": milestones}
++
++
++def group_names(participants: list[str]) -> str:
++    return " + ".join(GROUP_NAMES[p] for p in participants)
++
++
++def render_group_milestones(plan: dict[str, Any] | None, day: str) -> str:
++    if not plan:
++        return ""
++    cards = []
++    for event in plan["milestones"]:
++        if event["date"] != day:
++            continue
++        cards.append('<article class="group-milestone" data-participants="' + ' '.join(event['participants']) + '"><p class="eyebrow">' + html.escape(group_names(event['participants'])) + ' · Date only / no fixed time</p><h3>' + html.escape(event['title']) + '</h3></article>')
++    return '<section class="group-context" aria-label="Group day context">' + ''.join(cards) + '</section>' if cards else ''
++
++
+ def public_itinerary_json(trip: dict[str, Any], places: dict[str, Any]) -> dict[str, Any]:
+     """Deliberately narrower than HTML: never serialize source objects or notes."""
+     if json_is_excluded(trip):
+         raise ValueError("Trip is excluded from public JSON publication")
+     stops = []
+     restaurants = []
++    plan = public_group_plan(trip, places)
+     for row in public_visits(trip, places):
+         visit, place = row["visit"], row["place"]
+         if json_is_excluded(visit) or json_is_excluded(place):
+@@ -358,12 +452,18 @@
+             raise ValueError("Public durationMinutes must be a nonnegative integer or null")
+         stops.append({**venue, "startTime": json_string(visit.get("startTime")),
+                       "durationMinutes": duration, "alternatives": alternatives})
++        if plan is not None:
++            stops[-1]["participants"] = group_participants(visit, default=True)
++            stops[-1]["attendance"] = "individual-plan" if len(stops[-1]["participants"]) == 1 else "core-plan-verify-attendance"
+         for entry in [venue, *alternatives]:
+             if entry["category"] in {"food", "restaurant", "cafe"} and entry not in restaurants:
+                 restaurants.append(entry)
+     result = {"schemaVersion": 1, "name": json_string(trip.get("name") or "Itinerary"),
+               "startDate": json_string(trip.get("startDate")), "endDate": json_string(trip.get("endDate")),
+               "stops": stops, "restaurants": restaurants}
++    if plan is not None:
++        result["schemaVersion"] = 2
++        result["groupPlan"] = plan
+     result["version"] = hashlib.sha256(json.dumps(result, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode("utf-8")).hexdigest()
+     return result
+ 
+@@ -725,6 +825,13 @@
+         day = str(row["visit"].get("startTime", ""))[:10]
+         by_day[day].append(row)
+ 
++    group_plan = public_group_plan(trip, places)
++    if group_plan:
++        day = dt.date.fromisoformat(trip["startDate"])
++        end = dt.date.fromisoformat(trip["endDate"])
++        while day <= end:
++            by_day.setdefault(day.isoformat(), [])
++            day += dt.timedelta(days=1)
+     title = trip.get("name") or "Itinerary"
+     slug = slug or slugify(title)
+     generated = dt.datetime.now().astimezone().strftime("%Y-%m-%d %H:%M %Z")
+@@ -756,12 +863,17 @@
+         <script id="itinerary-text" type="application/json">{text_itinerary_json}</script>
+         """
+     day_sections = []
+-    previous_nav_place: dict[str, Any] | None = None
+     for day in sorted(by_day):
++        previous_by_lane = {}
+         items = []
+         for stop_index, row in enumerate(by_day[day]):
+             visit = row["visit"]
+             place = row["place"]
++            participants = group_participants(visit, default=True) if group_plan else []
++            lane = " ".join(participants)
++            previous_nav_place = previous_by_lane.get(lane)
++            participant_attr = f' data-participants="{lane}"' if group_plan else ""
++            participant_label = f'<p class="participant-label">{html.escape(group_names(participants))} · {"individual plan" if len(participants) == 1 else "core plan · attendance / seats to verify"}</p>' if group_plan else ""
+             loc = place.get("location", {})
+             note = safe_public_note(visit.get("notes"))
+             activity = visit.get("activity") or place.get("category", "Stop").title()
+@@ -839,8 +951,9 @@
+             stop_photo_page = render_venue_photo_page_link(str(visit.get("placeRef", "")))
+             stop_actions_html = f'<div class="actions stop-actions"><a class="action primary" href="{html.escape(from_here)}" target="_blank" rel="noopener">Navigate from here</a><a class="action" href="{html.escape(maps_url(place))}" target="_blank" rel="noopener">Details</a>{stop_photo_page}</div>' if is_nav_stop else ''
+             items.append(f"""
+-            <li id="stop-{html.escape(day)}-{stop_index}" class="stop{photo_class}"{support_attr} data-period="{period}" data-start="{html.escape(start)}" data-minutes="{int(visit.get('durationMinutes') or 0)}" data-closed="{closed}" data-nav="{html.escape(from_here)}" data-details="{html.escape(maps_url(place))}" data-day="{html.escape(day)}"{coffee_data}>
++            <li id="stop-{html.escape(day)}-{stop_index}" class="stop{photo_class}"{support_attr}{participant_attr} data-period="{period}" data-start="{html.escape(start)}" data-minutes="{int(visit.get('durationMinutes') or 0)}" data-closed="{closed}" data-nav="{html.escape(from_here)}" data-details="{html.escape(maps_url(place))}" data-day="{html.escape(day)}"{coffee_data}>
+               <article class="card">
++                {participant_label}
+                 <time class="time" datetime="{html.escape(start)}">{html.escape(time_label(start, visit.get('durationMinutes')))}</time>
+                 {photo_html}
+                 <details class="stop-details">
+@@ -860,7 +973,7 @@
+             </li>
+             """)
+             if is_nav_stop:
+-                previous_nav_place = place
++                previous_by_lane[lane] = place
+         period_targets = {}
+         for i, row in enumerate(by_day[day]):
+             start_time = str(row["visit"].get("startTime", ""))
+@@ -882,20 +995,43 @@
+           </div>
+             """
+         theme = day_theme(day)
++        context = render_group_milestones(group_plan, day)
++        flow_html = f'<ol class="day-flow" aria-label="Stops for {html.escape(day_title)}">{"".join(items)}</ol>'
++        if group_plan:
++            lanes = {}
++            for row, item in zip(by_day[day], items):
++                lane = " ".join(group_participants(row["visit"], default=True))
++                lanes.setdefault(lane, []).append(item)
++            flow_html = '<div class="group-lanes">' + ''.join(
++                '<section class="group-lane" data-participants="' + lane + '"><h3 class="lane-heading">' + html.escape(group_names(lane.split())) + (' · shared core plan' if len(lane.split()) > 1 else ' · individual plan') + '</h3><ol class="day-flow">' + ''.join(cards) + '</ol></section>' for lane, cards in lanes.items()) + '</div>'
++            if day == "2027-02-03": theme = {**theme, "title": "Arrivals & Tokyo · rejoin when ready"}
++            elif day == "2027-02-06": theme = {**theme, "title": "Two routes · Mito / Kamakura"}
++            elif day < "2027-02-03": theme = {**theme, "title": "Three arrivals · the trip begins"}
++        start_summary = (time_label(str(by_day[day][0]["visit"].get("startTime", ""))) + " start · " + ("Chicago local time" if day == "2027-02-02" else "Japan local time")) if by_day[day] else "Date-only milestones · flight / activity times TBD"
+         day_sections.append(f"""
+         <section class="day" data-day="{html.escape(day)}" style="--day-accent:#1f513f;">
+           <div class="day-hero">
+-            <p class="eyebrow">Day {days.index(day) + 1:02d} / {len(days):02d} · {'Chicago' if day == days[0] else 'Japan'} · {len(by_day[day])} stops</p>
++            <p class="eyebrow">Day {days.index(day) + 1:02d} / {len(days):02d} · {'Group travel' if group_plan else ('Chicago' if day == days[0] else 'Japan')} · {len(by_day[day])} stops</p>
+             <h2>{html.escape(theme['title'])}</h2>
+-            <p class="day-summary">{html.escape(time_label(str(by_day[day][0]['visit'].get('startTime', ''))))} start · {'Chicago local time' if day == days[0] else 'Japan local time'}</p>
++            <p class="day-summary">{html.escape(start_summary)}</p>
+           </div>
++          {context}
+           {period_nav}
+-          <ol class="day-flow" aria-label="Stops for {html.escape(day_title)}">{''.join(items)}</ol>
++          {flow_html}
+         </section>
+         """)
+ 
+-    day_summaries = {day: public_text_itinerary(trip, [row for row in rows if str(row['visit'].get('startTime',''))[:10] == day]) for day in days}
++    day_summaries = {day: public_text_itinerary({**trip, "_textDays": [day]}, [row for row in rows if str(row['visit'].get('startTime',''))[:10] == day]) for day in days}
+     day_summaries_json = json.dumps(day_summaries, ensure_ascii=False).replace("</", "<\\/")
++    arrival_overview = ""
++    if group_plan:
++        arrival_rows = []
++        for arrival in group_plan["arrivalGroups"]:
++            departure = dt.date.fromisoformat(arrival["departureDate"]).strftime("%b %-d")
++            arrival_date = dt.date.fromisoformat(arrival["arrivalDate"]).strftime("%b %-d")
++            arrival_rows.append('<p>' + html.escape(group_names(arrival["participants"]) + ' · ' + departure + ' → ' + arrival_date) + '</p>')
++        arrival_overview = '<details class="arrival-overview"><summary>Three arrival groups</summary>' + ''.join(arrival_rows) + '<p>Friends’ flight times TBD; James’s exact flights remain in his timed plan. Dave + Guni: Richmond Jan 31–Feb 2. From Feb 2, all four friends use Mitsui Garden Hotel Shiodome Italia-gai; James joins Feb 3.</p></details>'
++    group_controls = arrival_overview + '<div class="group-selector"><label for="group-picker">Whose plan?</label><select id="group-picker"><option value="everyone">Everyone</option><option value="james">James</option><option value="dave guni">Dave + Guni</option><option value="dan con">Dan + Con</option></select><p>Core group plan, not a promise of five seats or tickets. Date-only context is separate from timed stops.</p></div>' if group_plan else ''
+     planning_section = f'<section id="planning-view" data-view="planning" aria-label="Map and planning" hidden>{map_section}{copy_section}<button type="button" class="download-day" id="download-day">Download selected day for offline use</button><p class="offline-note">Only the day summary you download is available offline. Maps, photos and this page still need internet.</p></section>'
+ 
+     return f"""<!doctype html>
+@@ -907,6 +1043,14 @@
+   <meta name="robots" content="noindex">
+   <style>
+ 
++.arrival-overview {{margin:10px auto;max-width:740px;font-size:13px;line-height:1.6;}} .arrival-overview summary {{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:700;}} .arrival-overview p {{margin:6px 0;}} .group-selector {{margin:16px auto;max-width:740px;}} .group-selector label {{display:block;font-weight:700;margin-bottom:6px;}}
++.group-selector select {{min-height:44px;width:100%;max-width:100%;padding:8px;background:#fffefb;color:#233b31;border:1px solid #b7c4b7;border-radius:8px;}}
++.group-selector p,.participant-label {{font-size:12px;line-height:1.5;color:#66736b;}} .group-selector p {{margin-top:8px;}}
++.group-context {{display:grid;gap:12px;margin:16px 0 24px;}}
++.group-milestone {{padding:16px;background:#ecefe6;border-radius:8px;min-width:0;overflow-wrap:anywhere;}}
++.group-milestone h3 {{font:500 19px/1.4 Georgia,serif;margin-top:6px;}}
++.group-lane {{min-width:0;}} .lane-heading {{font:600 21px/1.3 Georgia,serif;margin:18px 0;}}
++.participant-label {{padding:12px 16px 0;}}
+ :root {{ color-scheme:light; --ink:#233b31; --muted:#66736b; --line:#dddcd2; --bg:#f7f5ef; --card:#fffefb; --accent:#315f49; --day-accent:#315f49; }}
+ * {{ box-sizing:border-box; }}
+ html {{ overflow-x:clip; scroll-behavior:smooth; }}
+@@ -1054,6 +1198,7 @@
+ <main>
+   <nav class="day-tabs" aria-label="Itinerary views"><button type="button" class="tab-button" data-tab="today" aria-pressed="true">Day plan</button><button type="button" class="tab-button" data-tab="planning" aria-pressed="false">Map / Planning</button></nav>
+     <div id="today-view" data-view="today" aria-label="Day plan">
++    {group_controls}
+     <div class="date-dock"><section id="day-carousel" class="day-carousel" aria-label="Browse itinerary days">
+       <button type="button" id="carousel-prev" class="carousel-arrow" aria-label="Previous day">‹</button>
+       <div class="carousel-track"><div id="carousel-slides" class="carousel-slides">{''.join(f'<button type="button" class="carousel-day" data-day="{html.escape(day)}">{html.escape(date_label(day))}</button>' for day in days)}</div></div>
+@@ -1110,6 +1255,7 @@
+     document.getElementById('carousel-position').textContent=`${{index+1}} of ${{cards.length}}`;
+     centerSelectedCard();
+   }}
++  const groupPicker=document.getElementById('group-picker');
+   function setDay(key, now=new Date()) {{
+     const section=days.find(d=>d.dataset.day===key); if(!section)return;
+     const previous=days.find(d=>!d.hidden), changing=previous && previous!==section;
+@@ -1119,15 +1265,31 @@
+ 
+     picker.value=key; syncCarousel(key);
+     days.forEach(d=>d.hidden=d!==section);
+-    const liveDay=liveTripDay(now), tokyo=nowPartsFor('Asia/Tokyo',now), zone=key===first?'America/Chicago':'Asia/Tokyo'; const nowParts=nowPartsFor(zone,now);
++    const liveDay=liveTripDay(now), tokyo=nowPartsFor('Asia/Tokyo',now), zone=(key==='2027-02-02'||key===first)?'America/Chicago':'Asia/Tokyo'; const nowParts=nowPartsFor(zone,now);
+     const live=!!liveDay && key===liveDay; nextCard.dataset.live=String(live); cue.dataset.live=String(live);
+-    cue.textContent=live ? (key===first ? `Today · Chicago local time ${{nowParts.hour}}:${{nowParts.minute}}` : `Today in Japan · ${{nowParts.hour}}:${{nowParts.minute}} JST`) : (dateKey(tokyo)<first ? `Preview day · not live · Today in Japan ${{tokyo.hour}}:${{tokyo.minute}} JST` : (dateKey(tokyo)>last ? `Selected day · trip dates have passed · Japan time` : `Selected day · preview · Japan local time ${{tokyo.hour}}:${{tokyo.minute}} JST`));
++    cue.textContent=live ? (zone==='America/Chicago' ? `Today · Chicago local time ${{nowParts.hour}}:${{nowParts.minute}}` : `Today in Japan · ${{nowParts.hour}}:${{nowParts.minute}} JST`) : (dateKey(tokyo)<first ? `Preview day · not live · Today in Japan ${{tokyo.hour}}:${{tokyo.minute}} JST` : (dateKey(tokyo)>last ? `Selected day · trip dates have passed · Japan time` : `Selected day · preview · Japan local time ${{tokyo.hour}}:${{tokyo.minute}} JST`));
+     const nowMinute=Number(nowParts.hour)*60+Number(nowParts.minute);
+-    const stops=[...section.querySelectorAll('.stop')].filter(s=>s.dataset.closed!=='true');
++    const selected=groupPicker?.value||'everyone', selectedPeople=selected.split(' ');
++    section.querySelectorAll('[data-participants]').forEach(node=>{{node.hidden=selected!=='everyone' && !node.dataset.participants.split(' ').some(p=>selectedPeople.includes(p));}});
++    section.querySelectorAll('.period-nav a').forEach(a=>{{const target=document.getElementById(a.hash.slice(1));a.hidden=!!target?.hidden;}});
++    const stops=[...section.querySelectorAll('.stop')].filter(s=>s.dataset.closed!=='true').filter(s=>!s.hidden);
++    if(groupPicker){{
++      const contextCount=section.querySelectorAll('.group-milestone:not([hidden])').length;
++      const heading=section.querySelector('.day-hero .eyebrow');
++      heading.textContent=heading.textContent.split(' · ')[0]+' · '+(selected==='everyone'?'Group travel':groupPicker.selectedOptions[0].textContent)+' · '+stops.length+' timed stops · '+contextCount+' date-only plans';
++      const summary=section.querySelector('.day-summary');
++      summary.textContent=stops.length ? 'Timed plan starts '+stops[0].querySelector('.time').textContent+' · '+(zone==='America/Chicago'?'Chicago local time':'Japan local time') : 'Date-only context · no fixed activity or flight times for this view';
++    }}
++    const parallel=selected==='everyone' && new Set([...section.querySelectorAll('[data-participants]')].filter(n=>!n.hidden).map(n=>n.dataset.participants)).size>1;
++    const empty=section.querySelector('.group-empty');
++    if(empty)empty.remove();
++    if(groupPicker && !section.querySelector('[data-participants]:not([hidden])')){{const p=document.createElement('p');p.className='group-empty';p.textContent='No separate plan recorded for this group today · details TBD.';section.appendChild(p);}}
++    nextCard.hidden=parallel;
++    if(parallel)cue.textContent+=' · Parallel plans below · choose a group for next up';
+     const timed=stops.map(s=>{{const m=s.dataset.start.match(/T(\\d\\d):(\\d\\d)/); if(!m)return null; const start=Number(m[1])*60+Number(m[2]), duration=Number(s.dataset.minutes)||0; return {{s,start,end:start+duration}};}}).filter(Boolean);
+     const inProgress=live ? timed.find(x=>x.start<=nowMinute && nowMinute<x.end) : null;
+     const upcoming=live ? timed.find(x=>x.start>nowMinute) : null;
+-    const chosen=inProgress?.s || upcoming?.s || (!live?stops[0]:null);
++    const chosen=parallel ? null : (inProgress?.s || upcoming?.s || (!live?stops[0]:null));
+     section.querySelectorAll('.stop').forEach(s=>{{s.classList.toggle('is-next',s===chosen);s.classList.toggle('is-now',s===inProgress?.s);}});
+     nextImage.hidden=true; nextNav.hidden=true; nextDetails.hidden=true; nextCard.classList.remove('has-image');
+     if(chosen) {{
+@@ -1148,7 +1310,7 @@
+     }}
+     requestAnimationFrame(()=>{{
+       if(anchorMinute){{
+-        const candidates=[...section.querySelectorAll('.stop')];
++        const candidates=[...section.querySelectorAll('.stop')].filter(s=>!s.hidden);
+         const target=candidates.find(s=>s.dataset.start.slice(11,16)>=anchorMinute)||candidates.at(-1);
+         if(target)window.scrollTo({{top:Math.max(0,window.scrollY+target.getBoundingClientRect().top-80),behavior:'instant'}});
+       }}
+@@ -1158,7 +1320,7 @@
+ 
+   function updateDayFlow() {{
+     const section=days.find(d=>!d.hidden); if(!section)return;
+-    const list=section.querySelector('.day-flow'); if(!list)return;
++    const list=[...section.querySelectorAll('.day-flow')].find(l=>!l.closest('[hidden]')); if(!list)return;
+     let marker=list.querySelector('.flow-marker');
+     if(!marker){{marker=document.createElement('span');marker.className='flow-marker';marker.setAttribute('aria-hidden','true');list.appendChild(marker);}}
+     const rect=list.getBoundingClientRect(), stops=[...list.querySelectorAll('.stop')];
+@@ -1187,6 +1349,7 @@
+   document.addEventListener('toggle',queueDayFlow,true);
+   if('ResizeObserver' in window)new ResizeObserver(queueDayFlow).observe(document.getElementById('day-section-list'));
+ 
++  groupPicker?.addEventListener('change',()=>setDay(picker.value));
+   picker.value=initialDay();
+   picker.addEventListener('change',()=>setDay(picker.value)); setDay(picker.value); setInterval(()=>setDay(picker.value),60000);
+   const carousel=document.getElementById('day-carousel');

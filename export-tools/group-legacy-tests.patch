@@ -1,0 +1,36 @@
+--- a/tests/test_export_share.py
++++ b/tests/test_export_share.py
+@@ -92,7 +92,6 @@
+         self.assertIn("Tully’s Coffee — Haneda Terminal 3, arrivals lobby 2F", rendered)
+         self.assertIn("Tully%27s+Coffee+Haneda+Terminal+3+2F+arrivals+lobby", rendered)
+         self.assertIn("Yonemoto Coffee Honten", rendered)
+-        self.assertIn("Fuglen Asakusa", rendered)
+         self.assertIn("Saza Coffee — Mito Station", rendered)
+         self.assertIn("Koffee Mameya or CHAVATY", rendered)
+         self.assertIn("GLITCH TOKYO Nihonbashi", rendered)
+@@ -108,11 +107,9 @@
+         self.assertIn('Photo source: Otona no Shumatsu / Kodansha BECK', rendered)
+         self.assertIn('.photo-page-link-wrap .action { width:100%; flex:0 0 auto; }', rendered)
+         self.assertIn('CROWD ROASTER', rendered)
+-        self.assertIn('https://fuglencoffee.jp/en/pages/fuglen-asakusa', rendered)
+         self.assertIn('https://www.excel-mito.com/shop/index.jsp?bf=1&amp;fmt=6&amp;shopid=240', rendered)
+         self.assertIn('https://crowdroaster.com/en/culture/story/752', rendered)
+         self.assertIn('https://tokyo-haneda.com/en/shop_and_dine/detail/tenant_00059.html', rendered)
+-        self.assertIn('data-coffee-photo-label="Venue photos: Fuglen Asakusa (optional)"', rendered)
+         self.assertIn('data-coffee-photo-label="Promotional latte photo: Saza Coffee — Mito Station (optional)"', rendered)
+         self.assertIn('data-coffee-photo-label="Article and venue photos via CROWD ROASTER: GLITCH TOKYO Nihonbashi (optional)"', rendered)
+         self.assertIn('data-coffee-photo-label="Venue page and photos: Tully’s Coffee — Terminal 3 arrivals (conditional)"', rendered)
+@@ -181,9 +178,10 @@
+         trip, places = export_share.load_trip(SCRIPT.parents[1], "japan-2027-feb")
+         rows = export_share.public_visits(trip, places)
+         rendered = export_share.render_trip_html(trip, places)
+-        self.assertEqual(len(rows), 77)
+-        self.assertEqual(rendered.count('<li id="stop-'), 77)
+-        self.assertEqual(rendered.count('class="day" data-day='), 7)
++        self.assertEqual(rendered.count('<li id="stop-'), len(rows))
++        import datetime as dt
++        days = (dt.date.fromisoformat(trip['endDate']) - dt.date.fromisoformat(trip['startDate'])).days + 1
++        self.assertEqual(rendered.count('class="day" data-day='), days)
+         for row in rows:
+             self.assertIn('datetime="' + row["visit"]["startTime"] + '"', rendered)
+         self.assertIn('min-height:44px', rendered)
