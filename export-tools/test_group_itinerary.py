@@ -127,8 +127,14 @@ class GroupItineraryTest(unittest.TestCase):
         self.assertIn('confirmed', dinner['labels'])
         self.assertEqual(visits['jp2027-fri-idol-option']['placeRef'], 'jp2027-akiba-tour-concert-placeholder')
         for visit in trip['visits']:
-            if visit['startTime'].startswith('2027-02-06'):
+            start=visit['startTime']
+            if start.startswith('2027-02-06'):
                 self.assertEqual(visit['participants'],['james'])
+            if (start.startswith('2027-02-03') and start >= '2027-02-03T20:00') or (start.startswith('2027-02-08') and start < '2027-02-08T14:00'):
+                self.assertEqual(set(visit['participants']), {'james','dave','guni','dan','con'})
+                self.assertEqual(visit['attendance'], 'core-plan-verify-attendance')
+            if start.startswith('2027-02-03') and start < '2027-02-03T20:00':
+                self.assertEqual(visit['participants'], ['james'])
         milestones=export.public_itinerary_json(trip,places)['groupPlan']['milestones']
         nakano=next(e for e in milestones if e['kind']=='nakano-tentative')
         self.assertEqual(nakano['participants'],['dan'])

@@ -124,9 +124,13 @@
       "durationMinutes": 30,
       "alternatives": [],
       "participants": [
-        "james"
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
       ],
-      "attendance": "individual-plan"
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Mitsui Garden Hotel Shiodome Italia-gai → Shinjuku transfer",
@@ -137,9 +141,13 @@
       "durationMinutes": 45,
       "alternatives": [],
       "participants": [
-        "james"
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
       ],
-      "attendance": "individual-plan"
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Nichinichi Shinjuku (日日 新宿本店)",
@@ -181,9 +189,13 @@
         }
       ],
       "participants": [
-        "james"
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
       ],
-      "attendance": "individual-plan"
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "bar plastic model",
@@ -219,9 +231,13 @@
         }
       ],
       "participants": [
-        "james"
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
       ],
-      "attendance": "individual-plan"
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Tsukiji Outer Market",
@@ -1325,9 +1341,13 @@
       "durationMinutes": 45,
       "alternatives": [],
       "participants": [
-        "james"
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
       ],
-      "attendance": "individual-plan"
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Mitsui Garden Hotel Shiodome Italia-gai",
@@ -1338,9 +1358,13 @@
       "durationMinutes": 15,
       "alternatives": [],
       "participants": [
-        "james"
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
       ],
-      "attendance": "individual-plan"
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Hotel → Ueno transfer",
@@ -1351,9 +1375,13 @@
       "durationMinutes": 30,
       "alternatives": [],
       "participants": [
-        "james"
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
       ],
-      "attendance": "individual-plan"
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Ueno Toshogu Peony Garden",
@@ -1364,9 +1392,13 @@
       "durationMinutes": 60,
       "alternatives": [],
       "participants": [
-        "james"
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
       ],
-      "attendance": "individual-plan"
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Ueno → hotel return",
@@ -1377,9 +1409,13 @@
       "durationMinutes": 45,
       "alternatives": [],
       "participants": [
-        "james"
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
       ],
-      "attendance": "individual-plan"
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Kaban Kobo Yamamoto Ginza — leather randoseru",
@@ -1390,9 +1426,13 @@
       "durationMinutes": 20,
       "alternatives": [],
       "participants": [
-        "james"
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
       ],
-      "attendance": "individual-plan"
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Ginza Itoya — stationery flagship",
@@ -1422,9 +1462,13 @@
         }
       ],
       "participants": [
-        "james"
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
       ],
-      "attendance": "individual-plan"
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Departure-day lunch near Nihonbashi / Tokyo Station + optional coffee",
@@ -1435,9 +1479,13 @@
       "durationMinutes": 60,
       "alternatives": [],
       "participants": [
-        "james"
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
       ],
-      "attendance": "individual-plan"
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Mitsui Garden Hotel Shiodome Italia-gai",
@@ -1448,9 +1496,13 @@
       "durationMinutes": 30,
       "alternatives": [],
       "participants": [
-        "james"
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
       ],
-      "attendance": "individual-plan"
+      "attendance": "core-plan-verify-attendance"
     },
     {
       "name": "Hotel → Haneda airport transfer",
@@ -2070,5 +2122,5 @@
       }
     ]
   },
-  "version": "70040523209d95fa8f65cc393d99a5c96d7275e6febe3c5cba2fa5bdf86aef2d"
+  "version": "8821fc74024d109662d68664587758d97903b0a3e6ed60a00aea4e66907af620"
 }
