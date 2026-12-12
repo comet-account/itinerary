@@ -744,7 +744,24 @@
       "address": "3-11-12 Sotokanda, Chiyoda-ku, Tokyo 101-0021, Japan",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Mandarake%20Complex%2C%203-11-12%20Sotokanda%2C%20Chiyoda-ku%2C%20Tokyo%20101-0021%2C%20Japan",
       "startTime": "2027-02-05T15:35",
-      "durationMinutes": 45,
+      "durationMinutes": 30,
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
+    },
+    {
+      "name": "Super Potato — Akihabara",
+      "category": "shopping",
+      "address": "Kitabayashi Building 3F–5F, 1-11-2 Sotokanda, Chiyoda-ku, Tokyo 101-0021, Japan",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Super%20Potato%20Akihabara%2C%20Kitabayashi%20Building%203F%E2%80%935F%2C%201-11-2%20Sotokanda%2C%20Chiyoda-ku%2C%20Tokyo%20101-0021%2C%20Japan",
+      "startTime": "2027-02-05T16:15",
+      "durationMinutes": 20,
       "alternatives": [],
       "participants": [
         "james",
@@ -760,8 +777,8 @@
       "category": "activity",
       "address": "Hirose Building B1F, 1-10-5 Sotokanda, Chiyoda-ku, Tokyo, Japan",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Melonbooks%20Akihabara%20Store%201%20%E2%80%94%20doujinshi%20browsing%2C%20Hirose%20Building%20B1F%2C%201-10-5%20Sotokanda%2C%20Chiyoda-ku%2C%20Tokyo%2C%20Japan",
-      "startTime": "2027-02-05T16:30",
-      "durationMinutes": 30,
+      "startTime": "2027-02-05T16:40",
+      "durationMinutes": 20,
       "alternatives": [],
       "participants": [
         "james",
@@ -779,6 +796,23 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=JUNGLE%20AKIBA%20Akihabara%20Radio%20Kaikan%207F%2C%201-15-16%20Sotokanda%2C%20Chiyoda-ku%2C%20Tokyo%20101-0021%2C%20Japan",
       "startTime": "2027-02-05T17:10",
       "durationMinutes": 20,
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
+    },
+    {
+      "name": "Bounce — Akihabara Electric Town Exit (optional storage)",
+      "category": "service",
+      "address": "1-2-12 Sotokanda, Chiyoda-ku, Tokyo 101-0021, Japan",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Bounce%20Luggage%20Storage%20JR%20Akihabara%20Station%20Electric%20Town%20Exit%2C%201-2-12%20Sotokanda%2C%20Chiyoda-ku%2C%20Tokyo%20101-0021%2C%20Japan&query_place_id=ChIJT_GKJu6NGGARooSsP7U3eSU",
+      "startTime": "2027-02-05T17:30",
+      "durationMinutes": 15,
       "alternatives": [],
       "participants": [
         "james",
@@ -2122,5 +2156,5 @@
       }
     ]
   },
-  "version": "51ccd365ccb4dac40052bdd2e345daffd2ed36ea9a1d3054a6d842225d4b919e"
+  "version": "2e549ba6653b4e99559a3ef16a8338f9b15e1fdf92d533dc3d695ed8d7d832b5"
 }
