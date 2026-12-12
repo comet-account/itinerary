@@ -773,12 +773,12 @@
       "attendance": "core-plan-verify-attendance"
     },
     {
-      "name": "Akihabara Electric Town",
-      "category": "activity",
-      "address": "1 Chome-12 Sotokanda, Chiyoda City, Tokyo 101-0021, Japan",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Akihabara%20Electric%20Town%2C%201%20Chome-12%20Sotokanda%2C%20Chiyoda%20City%2C%20Tokyo%20101-0021%2C%20Japan&query_place_id=ChIJZzSYoB2MGGARfBcicn7sx28",
-      "startTime": "2027-02-05T17:00",
-      "durationMinutes": 30,
+      "name": "JUNGLE AKIBA — Radio Kaikan 7F",
+      "category": "shopping",
+      "address": "1-15-16 Sotokanda, Chiyoda-ku, Tokyo 101-0021, Japan",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=JUNGLE%20AKIBA%20Akihabara%20Radio%20Kaikan%207F%2C%201-15-16%20Sotokanda%2C%20Chiyoda-ku%2C%20Tokyo%20101-0021%2C%20Japan",
+      "startTime": "2027-02-05T17:10",
+      "durationMinutes": 20,
       "alternatives": [],
       "participants": [
         "james",
@@ -2122,5 +2122,5 @@
       }
     ]
   },
-  "version": "8821fc74024d109662d68664587758d97903b0a3e6ed60a00aea4e66907af620"
+  "version": "51ccd365ccb4dac40052bdd2e345daffd2ed36ea9a1d3054a6d842225d4b919e"
 }
