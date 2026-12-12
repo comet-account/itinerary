@@ -705,13 +705,20 @@
       "attendance": "core-plan-verify-attendance"
     },
     {
-      "name": "Uogashi Nihon-Ichi — Atré Akihabara standing sushi",
-      "category": "food",
-      "address": "1 Chome-17-6 Sotokanda, Chiyoda City, Tokyo 101-0021, Japan",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Uogashi%20Nihonichi%2C%201%20Chome-17-6%20Sotokanda%2C%20Chiyoda%20City%2C%20Tokyo%20101-0021%2C%20Japan&query_place_id=ChIJbwVn96eOGGARkXzSrjKfZOU",
+      "name": "One up. AKIBA — sofubi / art toys",
+      "category": "shopping",
+      "address": "2-11-8 Kanda Sudacho, Chiyoda-ku, Tokyo 101-0041, Japan",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=One%20up.%20AKIBA%2C%202-11-8%20Kanda%20Sudacho%2C%20Chiyoda-ku%2C%20Tokyo%20101-0041%2C%20Japan",
       "startTime": "2027-02-05T15:00",
-      "durationMinutes": 25,
-      "alternatives": [],
+      "durationMinutes": 15,
+      "alternatives": [
+        {
+          "name": "Uogashi Nihon-Ichi — Atré Akihabara standing sushi",
+          "category": "food",
+          "address": "1 Chome-17-6 Sotokanda, Chiyoda City, Tokyo 101-0021, Japan",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Uogashi%20Nihonichi%2C%201%20Chome-17-6%20Sotokanda%2C%20Chiyoda%20City%2C%20Tokyo%20101-0021%2C%20Japan&query_place_id=ChIJbwVn96eOGGARkXzSrjKfZOU"
+        }
+      ],
       "participants": [
         "james",
         "dave",
@@ -2156,5 +2163,5 @@
       }
     ]
   },
-  "version": "2e549ba6653b4e99559a3ef16a8338f9b15e1fdf92d533dc3d695ed8d7d832b5"
+  "version": "42dc083caea6cf716a5cd47dc6e3521764c83631d0e5e941d4644f80c296e821"
 }
