@@ -600,23 +600,6 @@
       "attendance": "core-plan-verify-attendance"
     },
     {
-      "name": "talkative at Barneys New York Ginza — optional jewelry browse",
-      "category": "shopping",
-      "address": "Kojun Building, 6-8-7 Ginza, Chuo-ku, Tokyo 104-0061, Japan",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Barneys%20New%20York%20Ginza%20Store%2C%20Kojun%20Building%2C%206-8-7%20Ginza%2C%20Chuo-ku%2C%20Tokyo%20104-0061%2C%20Japan",
-      "startTime": "2027-02-04T19:30",
-      "durationMinutes": 20,
-      "alternatives": [],
-      "participants": [
-        "james",
-        "dave",
-        "guni",
-        "dan",
-        "con"
-      ],
-      "attendance": "core-plan-verify-attendance"
-    },
-    {
       "name": "Ginza Music Bar",
       "category": "food",
       "address": "Brown Place 4F, 7-8-13 Ginza, Chuo-ku, Tokyo 104-0061",
@@ -2180,5 +2163,5 @@
       }
     ]
   },
-  "version": "2ee0f4f21a7730d8fa207e95ec38df75827e2d7d681490c27c1f89b8906f7952"
+  "version": "a1688a4e8b441e1f7ef3053f21ede5695314a929d9dcbe49dbbab063b4e8980b"
 }
