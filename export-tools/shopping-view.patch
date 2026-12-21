@@ -1,0 +1,142 @@
+--- a/scripts/export_share.py
++++ b/scripts/export_share.py
+@@ -816,6 +816,87 @@
+         ("2027-02-08", "jp2027-mon-lunch-airport"): {"name": "GLITCH TOKYO Nihonbashi", "url": "https://www.google.com/maps/search/?api=1&query=GLITCH+TOKYO+Nihonbashi+1-1-3+Nihonbashi+Honcho", "condition": "About 13:00–13:15 only if nearby with a short queue; keep 13:30 bag pickup and 14:00 airport departure. Official store: https://shop.glitchcoffee.com/en/pages/store-tokyo", "photo_url": "https://crowdroaster.com/en/culture/story/752", "photo_label": "Article and venue photos via CROWD ROASTER: GLITCH TOKYO Nihonbashi (optional)"},
+     }
+     return definitions.get(key)
++
++
++def validated_shopping_items(trip: dict[str, Any], places: dict[str, Any]) -> list[dict[str, Any]]:
++    """Validate the curated schema before rendering; unknown metadata is never read."""
++    shopping = trip.get('shoppingList')
++    if shopping is None:
++        return []
++    if not isinstance(shopping, dict) or shopping.get('schemaVersion') != 1 or not isinstance(shopping.get('items'), list):
++        raise ValueError('Invalid shoppingList schema')
++    if len(shopping['items']) > 100:
++        raise ValueError('Too many shopping items')
++    ids = set()
++    result = []
++    for item in shopping['items']:
++        if not isinstance(item, dict):
++            raise ValueError('Invalid shopping item')
++        for key in ('id', 'target', 'area', 'status', 'guidance'):
++            if not isinstance(item.get(key), str) or not item[key].strip() or len(item[key]) > 4000:
++                raise ValueError('Invalid shopping text field: ' + key)
++        if item['id'] in ids or not re.fullmatch(r'[a-z0-9-]+', item['id']):
++            raise ValueError('Invalid or duplicate shopping id')
++        ids.add(item['id'])
++        if item['status'] not in {'planned', 'conditional', 'unscheduled'}:
++            raise ValueError('Invalid shopping status')
++        for key in ('budget', 'japaneseRequest', 'day'):
++            if key in item and (not isinstance(item[key], str) or len(item[key]) > 4000):
++                raise ValueError('Invalid optional shopping field')
++        day = item.get('day', '')
++        if day:
++            dt.date.fromisoformat(day)
++            if day < trip['startDate'] or day > trip['endDate']:
++                raise ValueError('Shopping day outside trip')
++        if item['status'] != 'unscheduled' and not day:
++            raise ValueError('Planned / conditional shopping needs a day')
++        shops = item.get('shops')
++        if not isinstance(shops, list) or not shops or len(shops) > 10:
++            raise ValueError('Shopping needs actual shops')
++        for shop in shops:
++            if not isinstance(shop, dict) or not isinstance(shop.get('placeRef'), str) or shop['placeRef'] not in places:
++                raise ValueError('Unresolved shopping shop')
++            if 'address' in shop and (not isinstance(shop['address'], str) or not shop['address'].strip()):
++                raise ValueError('Invalid shopping address')
++            sources = shop.get('sources')
++            if not isinstance(sources, list) or not sources or len(sources) > 10:
++                raise ValueError('Shopping needs source references')
++            for source in sources:
++                if not isinstance(source, dict) or not isinstance(source.get('label'), str) or not source['label'].strip() or not isinstance(source.get('url'), str):
++                    raise ValueError('Invalid shopping source')
++                url = urllib.parse.urlsplit(source['url'])
++                if url.scheme not in {'https', 'http'} or not url.hostname or url.username or url.password or url.fragment or any(c.isspace() for c in source['url']):
++                    raise ValueError('Invalid shopping source URL')
++        if not json_is_excluded(item):
++            public_shops = [shop for shop in shops if not json_is_excluded(shop) and not json_is_excluded(places[shop['placeRef']])]
++            if public_shops:
++                result.append({**item, 'shops': public_shops})
++    return result
++
++
++def render_shopping_view(trip: dict[str, Any], places: dict[str, Any]) -> str:
++    """Render only explicitly curated shopping fields, never raw place/trip notes."""
++    items = validated_shopping_items(trip, places)
++    groups: dict[tuple[str, str], list[str]] = defaultdict(list)
++    esc = lambda value: html.escape(str(value))
++    for item in items:
++        shop_cards = []
++        for shop in item['shops']:
++            place = places[shop['placeRef']]
++            if shop.get('address'):
++                place = {**place, 'location': {'address': shop['address']}, 'googleMaps': {**(place.get('googleMaps') or {}), 'address': shop['address']}}
++            params = {'api': '1', 'destination': location_query(place)}
++            place_id = (place.get('googleMaps') or {}).get('placeId')
++            if place_id:
++                params['destination_place_id'] = place_id
++            navigate = 'https://www.google.com/maps/dir/?' + urllib.parse.urlencode(params)
++            sources = ' '.join(f'<a class="action" href="{esc(source["url"])}" target="_blank" rel="noopener noreferrer">{esc(source["label"])}</a>' for source in shop['sources'])
++            shop_cards.append(f'<div class="shopping-shop"><h4>{esc(place["name"])}</h4><p>{esc((place.get("location") or {}).get("address", ""))}</p><div class="actions"><a class="action primary shopping-navigate" href="{esc(navigate)}" target="_blank" rel="noopener noreferrer">Navigate from here</a><a class="action" href="{esc(maps_url(place))}" target="_blank" rel="noopener noreferrer">Shop in Maps</a>{sources}</div></div>')
++        request = f'<details><summary>Show staff · Japanese request</summary><p lang="ja">{esc(item["japaneseRequest"])}</p></details>' if item.get('japaneseRequest') else ''
++        status = {'planned': 'Planned shopping stop', 'conditional': 'Conditional / optional', 'unscheduled': 'Unscheduled · do not route automatically'}[item['status']]
++        groups[(item.get('day', ''), item['area'])].append(f'<article class="shopping-card" data-shopping-id="{esc(item["id"])}" data-status="{esc(item["status"])}"><p class="eyebrow">{status}</p><h3>{esc(item["target"])}</h3><p class="shopping-budget">{esc(item.get("budget", "Price not verified"))}</p><p>{esc(item["guidance"])}</p>{request}{"".join(shop_cards)}</article>')
++    sections = ''.join(f'<section class="shopping-group"><h2>{esc(date_label(day) if day else "Not scheduled")} · {esc(area)}</h2>{"".join(cards)}</section>' for (day, area), cards in sorted(groups.items(), key=lambda pair: (pair[0][0] or '9999', pair[0][1])))
++    return '<section id="shopping-view" data-view="shopping" aria-label="Shopping guide" hidden><div class="shopping-intro"><p class="eyebrow">What to buy · where to look</p><h2>Shopping field guide</h2><p>A companion to the day plan, not extra stops. Planned means time is already allocated, not that an item is in stock. Conditional ideas remain skippable; unscheduled ideas have no approved visit.</p><p>Reference notes: December 2026. Recheck hours, prices and stock before February 2027. No purchases or inquiries made. Maps uses your current location only after you tap Navigate.</p></div>' + (sections or '<p>No shopping targets saved yet.</p>') + '</section>'
+ 
+ 
+ def render_trip_html(trip: dict[str, Any], places: dict[str, Any], *, slug: str | None = None) -> str:
+@@ -1067,7 +1148,21 @@
+ header h1 {{ font-size:13px; font-weight:650; line-height:1.4; letter-spacing:.01em; }}
+ header .meta {{ display:none; }}
+ main {{ padding:0 16px 32px; }}
+-.day-tabs {{ display:flex; gap:22px; border-bottom:1px solid var(--line); margin-bottom:0; }}
++.day-tabs {{ display:flex; flex-wrap:wrap; gap:18px; border-bottom:1px solid var(--line); margin-bottom:0; }}
++#shopping-view {{ width:min(100%,740px); margin:0 auto; line-height:1.65; overflow-wrap:anywhere; }}
++.shopping-intro {{ padding:24px 0 12px; }}
++.shopping-intro h2 {{ font:500 30px/1.2 Georgia,serif; margin:8px 0 14px; }}
++.shopping-intro p + p {{ margin-top:12px; color:var(--muted); font-size:13px; }}
++.shopping-group > h2 {{ font:500 22px/1.35 Georgia,serif; margin:24px 0 14px; }}
++.shopping-card {{ background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; margin:14px 0; min-width:0; }}
++.shopping-card h3 {{ font:500 25px/1.25 Georgia,serif; margin:8px 0; }}
++.shopping-card .shopping-budget {{ color:var(--accent); font-weight:650; margin-bottom:10px; }}
++.shopping-card summary {{ min-height:44px; padding:10px 0; cursor:pointer; font-weight:650; }}
++.shopping-shop {{ border-top:1px solid var(--line); margin-top:16px; padding-top:14px; min-width:0; }}
++.shopping-shop h4 {{ margin:0 0 6px; font-size:16px; }}
++.shopping-shop p {{ font-size:13px; color:var(--muted); }}
++.shopping-shop .actions {{ display:flex; flex-wrap:wrap; gap:8px; margin-top:12px; }}
++.shopping-shop .action {{ min-height:44px; max-width:100%; display:inline-flex; align-items:center; white-space:normal; }}
+ .tab-button {{ min-height:44px; padding:10px 0 9px; color:var(--muted); border:0; border-bottom:2px solid transparent; background:transparent; font-size:13px; font-weight:600; }}
+ .tab-button[aria-pressed="true"] {{ color:var(--ink); border-bottom-color:var(--accent); }}
+ .date-dock {{ position:sticky; top:0; z-index:20; display:grid; grid-template-columns:minmax(0,1fr) 44px; gap:4px; padding:5px 0; padding-top:max(5px,env(safe-area-inset-top)); background:rgba(247,245,239,.97); backdrop-filter:blur(16px); border-bottom:1px solid var(--line); }}
+@@ -1196,7 +1291,7 @@
+   <div class="meta">{html.escape(trip.get('startDate', ''))} → {html.escape(trip.get('endDate', ''))} · {len(rows)} public stops · Exported {html.escape(generated)}</div>
+ </div></header>
+ <main>
+-  <nav class="day-tabs" aria-label="Itinerary views"><button type="button" class="tab-button" data-tab="today" aria-pressed="true">Day plan</button><button type="button" class="tab-button" data-tab="planning" aria-pressed="false">Map / Planning</button></nav>
++  <nav class="day-tabs" aria-label="Itinerary views"><button type="button" class="tab-button" data-tab="today" aria-pressed="true">Day plan</button><button type="button" class="tab-button" data-tab="shopping" aria-pressed="false">Shopping</button><button type="button" class="tab-button" data-tab="planning" aria-pressed="false">Map / Planning</button></nav>
+     <div id="today-view" data-view="today" aria-label="Day plan">
+     {group_controls}
+     <div class="date-dock"><section id="day-carousel" class="day-carousel" aria-label="Browse itinerary days">
+@@ -1215,6 +1310,7 @@
+ </details>
+   </div>
+   {planning_section}
++  {render_shopping_view(trip, places)}
+ </main>
+ <script id="day-summaries" type="application/json">{day_summaries_json}</script>
+ <script>
+@@ -1356,9 +1452,9 @@
+   if('ResizeObserver' in window) new ResizeObserver(centerSelectedCard).observe(document.querySelector('.carousel-track'));
+   else window.addEventListener('resize',centerSelectedCard,{{passive:true}});
+   document.querySelectorAll('[data-tab]').forEach(tab=>tab.addEventListener('click',()=>{{
+-    const planning=tab.dataset.tab==='planning'; document.getElementById('today-view').hidden=planning; document.getElementById('planning-view').hidden=!planning;
++    const view=tab.dataset.tab; document.querySelectorAll('[data-view]').forEach(section=>section.hidden=section.dataset.view!==view);
+     document.querySelectorAll('[data-tab]').forEach(t=>t.setAttribute('aria-pressed',String(t===tab)));
+-    window.scrollTo({{top:0,behavior:'instant'}}); if(!planning) requestAnimationFrame(()=>{{centerSelectedCard();updateDayFlow();}});
++    window.scrollTo({{top:0,behavior:'instant'}}); if(view==='today') requestAnimationFrame(()=>{{centerSelectedCard();updateDayFlow();}});
+   }}));
+   document.getElementById('carousel-prev').addEventListener('click',()=>{{const i=picker.selectedIndex;if(i>0)setDay(picker.options[i-1].value);}});
+   document.getElementById('carousel-next').addEventListener('click',()=>{{const i=picker.selectedIndex;if(i<picker.options.length-1)setDay(picker.options[i+1].value);}});

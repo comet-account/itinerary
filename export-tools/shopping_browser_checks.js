@@ -1,0 +1,46 @@
+(() => {
+  const check = (condition, message) => { if (!condition) throw new Error(message); };
+  const expected = ['bedding', 'talkative', 'scissors', 'food-replicas', 'sofubi', 'vintage-robots', 'retro-games', 'doujinshi', 'silver', 'mirumi', 'randoseru', 'stationery', 'bizen'].sort();
+  const picker = document.getElementById('day-picker');
+  const traveler = document.getElementById('group-picker');
+  const before = {day: picker.value, traveler: traveler?.value};
+  const tab = name => document.querySelector(`[data-tab="${name}"]`).click();
+  const visibleViews = () => [...document.querySelectorAll('[data-view]')].filter(x => !x.hidden).map(x => x.dataset.view);
+  tab('shopping');
+  check(JSON.stringify(visibleViews()) === '["shopping"]', 'Shopping is its own view');
+  const cards = [...document.querySelectorAll('.shopping-card')];
+  check(JSON.stringify(cards.map(x => x.dataset.shoppingId).sort()) === JSON.stringify(expected), 'Exact 13 curated targets');
+  const shops = [...document.querySelectorAll('.shopping-shop')];
+  check(shops.length === 14, '14 independent shop entries');
+  const navigations = [...document.querySelectorAll('.shopping-navigate')];
+  check(navigations.length === 14, 'Each shop has navigation');
+  navigations.forEach(a => {
+    const url = new URL(a.href);
+    check(url.origin === 'https://www.google.com' && url.pathname === '/maps/dir/', 'Actual Google Maps directions');
+    check(!url.searchParams.has('origin') && !!url.searchParams.get('destination'), 'Current-location destination');
+  });
+  shops.forEach(shop => check(shop.querySelectorAll('a').length >= 3, 'Maps plus at least one reference'));
+  const bizen = document.querySelector('[data-shopping-id="bizen"]');
+  check(bizen.dataset.status === 'unscheduled' && bizen.textContent.includes('CLOSED THURSDAY'), 'Bizen is not a routed Thursday/Monday visit');
+  check(document.querySelector('[data-shopping-id="mirumi"]').dataset.status === 'conditional', 'Mirumi is conditional');
+  check(document.querySelector('[data-shopping-id="talkative"]').textContent.includes('not personal ownership'), 'Styled editorial caveat');
+  check(document.querySelector('[data-shopping-id="randoseru"]').textContent.includes('under ¥50,000'), 'Children’s randoseru budget');
+  check(!document.getElementById('shopping-view').textContent.toLowerCase().includes('topologie'), 'Removed purchase not reintroduced');
+  check(document.documentElement.scrollWidth <= innerWidth, 'No document overflow');
+  const controls = [...document.querySelectorAll('#shopping-view a,#shopping-view summary,[data-tab]')];
+  check(controls.every(e => e.getBoundingClientRect().height >= 44), '44px touch targets');
+  check([...document.querySelectorAll('#shopping-view *')].every(e => { const r=e.getBoundingClientRect(); return !r.width || (r.left>=-1 && r.right<=innerWidth+1); }), 'No clipped horizontal overflow');
+  const summary = document.querySelector('#shopping-view summary');
+  check(!summary.parentElement.open, 'Japanese request starts closed');
+  summary.click(); check(summary.parentElement.open, 'Japanese request opens');
+  check(!!summary.parentElement.querySelector('[lang="ja"]'), 'Japanese language annotation');
+  summary.click(); check(!summary.parentElement.open, 'Japanese request closes');
+  tab('planning'); check(JSON.stringify(visibleViews()) === '["planning"]', 'Planning still works');
+  check(!!document.getElementById('copy-itinerary'), 'AI text control preserved');
+  tab('today'); check(JSON.stringify(visibleViews()) === '["today"]', 'Day plan restored');
+  check(picker.value === before.day && traveler?.value === before.traveler, 'Selected day and traveler preserved');
+  check(document.querySelector('.day:not([hidden])')?.dataset.day === before.day, 'Visible day matches selection');
+  tab('shopping');
+  const result = {width: innerWidth, targets: cards.length, shops: shops.length, currentLocationLinks: navigations.length, minControlHeight: Math.min(...controls.map(e=>e.getBoundingClientRect().height)), day: before.day, traveler: before.traveler, assertions: 'passed'};
+  return result;
+})()
