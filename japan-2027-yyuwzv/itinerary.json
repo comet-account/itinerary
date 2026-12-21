@@ -262,7 +262,7 @@
       "address": "4 Chome-10-12 Tsukiji, Chuo City, Tokyo 104-0045, Japan",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Maguroya%20Kurogin%2C%204%20Chome-10-12%20Tsukiji%2C%20Chuo%20City%2C%20Tokyo%20104-0045%2C%20Japan&query_place_id=ChIJsQIg2t6LGGAR8w_OrbyqA3U",
       "startTime": "2027-02-04T09:00",
-      "durationMinutes": 30,
+      "durationMinutes": 15,
       "alternatives": [
         {
           "name": "SeaGen 海玄 — another-day candidate only",
@@ -285,8 +285,8 @@
       "category": "food",
       "address": "4 Chome-10-10 Tsukiji, Chuo City, Tokyo 104-0045, Japan",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Tsukiji+Yamacho&query_place_id=ChIJpYBA196LGGARHJnwxaxGNKg",
-      "startTime": "2027-02-04T09:35",
-      "durationMinutes": 10,
+      "startTime": "2027-02-04T09:15",
+      "durationMinutes": 5,
       "alternatives": [],
       "participants": [
         "james",
@@ -302,8 +302,8 @@
       "category": "cafe",
       "address": "4 Chome-11-1 Tsukiji, Chuo City, Tokyo 104-0045, Japan",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Yonemoto+Coffee+Head+Shop&query_place_id=ChIJoylsI9-LGGAREulpP6iK2yY",
-      "startTime": "2027-02-04T10:00",
-      "durationMinutes": 15,
+      "startTime": "2027-02-04T09:20",
+      "durationMinutes": 5,
       "alternatives": [
         {
           "name": "Kaki Goya Tsukiji Shokudo",
@@ -322,12 +322,46 @@
       "attendance": "core-plan-verify-attendance"
     },
     {
-      "name": "Nishikawa Nihonbashi / Tokyo area store",
+      "name": "Tsukiji → Yamamoto Ginza transfer",
       "category": "activity",
-      "address": "Japan, 〒103-0027 Tokyo, Chuo City, Nihonbashi, 1 Chome−4−1 一丁目三井ビルディング 地下 1階",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nihonbashi%20Nishikawa%2C%20Japan%2C%20%E3%80%92103-0027%20Tokyo%2C%20Chuo%20City%2C%20Nihonbashi%2C%201%20Chome%E2%88%924%E2%88%921%20%E4%B8%80%E4%B8%81%E7%9B%AE%E4%B8%89%E4%BA%95%E3%83%93%E3%83%AB%E3%83%87%E3%82%A3%E3%83%B3%E3%82%B0%20%E5%9C%B0%E4%B8%8B%201%E9%9A%8E&query_place_id=ChIJNWzsRVaJGGARwO8NgCafp04",
-      "startTime": "2027-02-04T10:15",
-      "durationMinutes": 45,
+      "address": "Tokyo — walking / local transit planning allowance",
+      "googleMapsUrl": null,
+      "startTime": "2027-02-04T09:25",
+      "durationMinutes": 35,
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
+    },
+    {
+      "name": "Kaban Kobo Yamamoto Ginza — leather randoseru",
+      "category": "shopping",
+      "address": "Albore Ginza B1F, 2-4-18 Ginza, Chuo City, Tokyo 104-0061, Japan",
+      "googleMapsUrl": "https://maps.app.goo.gl/nn976JtkrDBVfJwF7",
+      "startTime": "2027-02-04T10:00",
+      "durationMinutes": 25,
+      "alternatives": [],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
+    },
+    {
+      "name": "Yamamoto Ginza → Nishikawa Nihonbashi transfer",
+      "category": "activity",
+      "address": "Tokyo — walking / local transit planning allowance",
+      "googleMapsUrl": null,
+      "startTime": "2027-02-04T10:25",
+      "durationMinutes": 35,
       "alternatives": [],
       "participants": [
         "james",
@@ -1459,23 +1493,6 @@
       "attendance": "core-plan-verify-attendance"
     },
     {
-      "name": "Kaban Kobo Yamamoto Ginza — leather randoseru",
-      "category": "shopping",
-      "address": "Albore Ginza B1F, 2-4-18 Ginza, Chuo City, Tokyo 104-0061, Japan",
-      "googleMapsUrl": "https://maps.app.goo.gl/nn976JtkrDBVfJwF7",
-      "startTime": "2027-02-08T11:15",
-      "durationMinutes": 20,
-      "alternatives": [],
-      "participants": [
-        "james",
-        "dave",
-        "guni",
-        "dan",
-        "con"
-      ],
-      "attendance": "core-plan-verify-attendance"
-    },
-    {
       "name": "Ginza Itoya — stationery flagship",
       "category": "shopping",
       "address": "2 Chome-7-15 Ginza, Chuo City, Tokyo 104-0061, Japan",
@@ -2163,5 +2180,5 @@
       }
     ]
   },
-  "version": "42dc083caea6cf716a5cd47dc6e3521764c83631d0e5e941d4644f80c296e821"
+  "version": "2ee0f4f21a7730d8fa207e95ec38df75827e2d7d681490c27c1f89b8906f7952"
 }
