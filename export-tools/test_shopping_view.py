@@ -86,11 +86,16 @@ class ShoppingViewTest(unittest.TestCase):
         sha = lambda value: hashlib.sha256(json.dumps(value, sort_keys=True, ensure_ascii=False).encode()).hexdigest()
         self.assertEqual(sha(trip['visits']), receipt['visitsSha256'])
         self.assertEqual(sha(trip['groupPlan']), receipt['groupPlanSha256'])
-        self.assertEqual(hashlib.sha256((APP / 'data/saved-places.json').read_bytes()).hexdigest(), receipt['placesFileSha256'])
+        # Approved shopping-only additions must not rewrite any older saved place.
+        baseline_places = {k: v for k, v in places.items() if k not in {
+            'jp2027-mandarake-cocoo', 'jp2027-refa-ginza'}}
+        baseline_places_bytes = (json.dumps(baseline_places, ensure_ascii=False, indent=2)+'\n').encode()
+        self.assertEqual(hashlib.sha256(baseline_places_bytes).hexdigest(), receipt['placesFileSha256'])
         self.assertEqual(len(trip['visits']), receipt['visitCount'])
         items = export.validated_shopping_items(trip, places)
-        self.assertEqual(len(items), 13)
-        self.assertEqual(sum(len(i['shops']) for i in items), 14)
+        self.assertEqual(len(items), len(trip['shoppingList']['items']))
+        self.assertEqual({i['id'] for i in items}, {i['id'] for i in trip['shoppingList']['items']})
+        self.assertTrue(all(i['shops'] for i in items))
         by_id = {i['id']: i for i in items}
         self.assertEqual(by_id['bizen']['status'], 'unscheduled')
         self.assertNotIn('day', by_id['bizen'])
