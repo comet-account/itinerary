@@ -1164,12 +1164,36 @@
       "attendance": "core-plan-verify-attendance"
     },
     {
-      "name": "Jingumae — flexible browsing / break",
-      "category": "activity",
-      "address": "Jingumae, Shibuya-ku, Tokyo, Japan",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Jingumae%20%E2%80%94%20flexible%20browsing%20%2F%20break%2C%20Jingumae%2C%20Shibuya-ku%2C%20Tokyo%2C%20Japan",
-      "startTime": "2027-02-07T14:45",
-      "durationMinutes": 25,
+      "name": "Iyoshi Cola — Shibuya Jingumae",
+      "category": "cafe",
+      "address": "Japan, 〒150-0001 Tokyo, Shibuya, Jingumae, 5 Chome−29−12 武居ビル",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Iyoshi%20Cola%2C%20Japan%2C%20%E3%80%92150-0001%20Tokyo%2C%20Shibuya%2C%20Jingumae%2C%205%20Chome%E2%88%9229%E2%88%9212%20%E6%AD%A6%E5%B1%85%E3%83%93%E3%83%AB&query_place_id=ChIJeSAL1WSNGGARRQOPnwYlYPo",
+      "startTime": "2027-02-07T14:50",
+      "durationMinutes": 10,
+      "alternatives": [
+        {
+          "name": "Departure — HARUNA",
+          "category": "activity",
+          "address": "Tokyo, Japan — exact fan-map photo pin",
+          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Departure%20%E2%80%94%20HARUNA%2C%20Tokyo%2C%20Japan%20%E2%80%94%20exact%20fan-map%20photo%20pin"
+        }
+      ],
+      "participants": [
+        "james",
+        "dave",
+        "guni",
+        "dan",
+        "con"
+      ],
+      "attendance": "core-plan-verify-attendance"
+    },
+    {
+      "name": "SHIBUichi BAKERY — optional takeaway",
+      "category": "bakery",
+      "address": "Amino Building 1F, 1-23-26 Shibuya, Shibuya-ku, Tokyo, Japan",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=SHIBUichi+BAKERY%2C+1-23-26+Shibuya%2C+Tokyo",
+      "startTime": "2027-02-07T15:05",
+      "durationMinutes": 10,
       "alternatives": [
         {
           "name": "Micasadeco & Cafe Jingumae",
@@ -1194,20 +1218,13 @@
       "attendance": "core-plan-verify-attendance"
     },
     {
-      "name": "Iyoshi Cola — Shibuya Jingumae",
-      "category": "cafe",
-      "address": "Japan, 〒150-0001 Tokyo, Shibuya, Jingumae, 5 Chome−29−12 武居ビル",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Iyoshi%20Cola%2C%20Japan%2C%20%E3%80%92150-0001%20Tokyo%2C%20Shibuya%2C%20Jingumae%2C%205%20Chome%E2%88%9229%E2%88%9212%20%E6%AD%A6%E5%B1%85%E3%83%93%E3%83%AB&query_place_id=ChIJeSAL1WSNGGARRQOPnwYlYPo",
-      "startTime": "2027-02-07T15:20",
-      "durationMinutes": 10,
-      "alternatives": [
-        {
-          "name": "Departure — HARUNA",
-          "category": "activity",
-          "address": "Tokyo, Japan — exact fan-map photo pin",
-          "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Departure%20%E2%80%94%20HARUNA%2C%20Tokyo%2C%20Japan%20%E2%80%94%20exact%20fan-map%20photo%20pin"
-        }
-      ],
+      "name": "Take Me Out — Regular Edition",
+      "category": "activity",
+      "address": "Tokyo, Japan — exact fan-map photo pin",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Take%20Me%20Out%20%E2%80%94%20Regular%20Edition%2C%20Tokyo%2C%20Japan%20%E2%80%94%20exact%20fan-map%20photo%20pin",
+      "startTime": "2027-02-07T15:30",
+      "durationMinutes": 5,
+      "alternatives": [],
       "participants": [
         "james",
         "dave",
@@ -1218,12 +1235,12 @@
       "attendance": "core-plan-verify-attendance"
     },
     {
-      "name": "Take Me Out — Regular Edition",
-      "category": "activity",
-      "address": "Tokyo, Japan — exact fan-map photo pin",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Take%20Me%20Out%20%E2%80%94%20Regular%20Edition%2C%20Tokyo%2C%20Japan%20%E2%80%94%20exact%20fan-map%20photo%20pin",
-      "startTime": "2027-02-07T15:45",
-      "durationMinutes": 5,
+      "name": "VIRON Shibuya — optional takeaway",
+      "category": "bakery",
+      "address": "Tsukada Building 1F, 33-8 Udagawacho, Shibuya-ku, Tokyo, Japan",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Patisserie+VIRON+Boulangerie+Shibuya%2C+33-8+Udagawacho+1F%2C+Tokyo",
+      "startTime": "2027-02-07T15:40",
+      "durationMinutes": 10,
       "alternatives": [],
       "participants": [
         "james",
@@ -1899,6 +1916,12 @@
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kaiten%20Sushi%20Ginza%20Onodera%20HONTEN%20%E2%80%94%20Omotesando&query_place_id=ChIJyZOxItGNGGARWwp9_I4dZDA"
     },
     {
+      "name": "Iyoshi Cola — Shibuya Jingumae",
+      "category": "cafe",
+      "address": "Japan, 〒150-0001 Tokyo, Shibuya, Jingumae, 5 Chome−29−12 武居ビル",
+      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Iyoshi%20Cola%2C%20Japan%2C%20%E3%80%92150-0001%20Tokyo%2C%20Shibuya%2C%20Jingumae%2C%205%20Chome%E2%88%9229%E2%88%9212%20%E6%AD%A6%E5%B1%85%E3%83%93%E3%83%AB&query_place_id=ChIJeSAL1WSNGGARRQOPnwYlYPo"
+    },
+    {
       "name": "Micasadeco & Cafe Jingumae",
       "category": "food",
       "address": "Japan, 〒150-0001 Tokyo, Shibuya, Jingumae, 6 Chome−13−2 １Ｆ",
@@ -1909,12 +1932,6 @@
       "category": "cafe",
       "address": "4-9-13 Jingumae, Minagawa Village #5, Shibuya-ku, Tokyo",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=HIGUMA%20Doughnuts%20%C3%97%20Coffee%20Wrights%20Omotesando&query_place_id=ChIJB4nX_beNGGARcvfg36ImbP8"
-    },
-    {
-      "name": "Iyoshi Cola — Shibuya Jingumae",
-      "category": "cafe",
-      "address": "Japan, 〒150-0001 Tokyo, Shibuya, Jingumae, 5 Chome−29−12 武居ビル",
-      "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Iyoshi%20Cola%2C%20Japan%2C%20%E3%80%92150-0001%20Tokyo%2C%20Shibuya%2C%20Jingumae%2C%205%20Chome%E2%88%9229%E2%88%9212%20%E6%AD%A6%E5%B1%85%E3%83%93%E3%83%AB&query_place_id=ChIJeSAL1WSNGGARRQOPnwYlYPo"
     },
     {
       "name": "Shibuya dinner / izakaya flex",
@@ -2163,5 +2180,5 @@
       }
     ]
   },
-  "version": "a1688a4e8b441e1f7ef3053f21ede5695314a929d9dcbe49dbbab063b4e8980b"
+  "version": "c212d96c1afb964d18f06aa29f3d45e6e8004e702dfc3cec6ea1b826b2913f3c"
 }
