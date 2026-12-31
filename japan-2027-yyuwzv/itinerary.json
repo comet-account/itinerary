@@ -917,7 +917,7 @@
       "category": "food",
       "address": "Tokyo Station / Nihonbashi / Ginza, Tokyo",
       "googleMapsUrl": null,
-      "startTime": "2027-02-06T07:00",
+      "startTime": "2027-02-06T07:30",
       "durationMinutes": 30,
       "alternatives": [],
       "participants": [
@@ -930,8 +930,8 @@
       "category": "activity",
       "address": "Tokyo / Mito transit planning allowance",
       "googleMapsUrl": null,
-      "startTime": "2027-02-06T07:30",
-      "durationMinutes": 30,
+      "startTime": "2027-02-06T08:00",
+      "durationMinutes": 45,
       "alternatives": [],
       "participants": [
         "james"
@@ -939,12 +939,12 @@
       "attendance": "individual-plan"
     },
     {
-      "name": "Morning train Tokyo → Mito",
+      "name": "Hitachi 5 — Tokyo → Mito / booking target, NOT BOOKED",
       "category": "transport",
       "address": "Tokyo Station / JR limited express toward Mito",
       "googleMapsUrl": null,
-      "startTime": "2027-02-06T08:00",
-      "durationMinutes": 120,
+      "startTime": "2027-02-06T08:53",
+      "durationMinutes": 83,
       "alternatives": [],
       "participants": [
         "james"
@@ -956,8 +956,8 @@
       "category": "activity",
       "address": "Tokyo / Mito transit planning allowance",
       "googleMapsUrl": null,
-      "startTime": "2027-02-06T10:00",
-      "durationMinutes": 45,
+      "startTime": "2027-02-06T10:16",
+      "durationMinutes": 49,
       "alternatives": [],
       "participants": [
         "james"
@@ -969,8 +969,8 @@
       "category": "activity",
       "address": "1 Chome-3-3 Tokiwacho, Mito, Ibaraki 310-0033, Japan",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Kairakuen%2C%201%20Chome-3-3%20Tokiwacho%2C%20Mito%2C%20Ibaraki%20310-0033%2C%20Japan&query_place_id=ChIJt43VZ0IkImARkblBKJUzdh0",
-      "startTime": "2027-02-06T10:45",
-      "durationMinutes": 90,
+      "startTime": "2027-02-06T11:05",
+      "durationMinutes": 70,
       "alternatives": [],
       "participants": [
         "james"
@@ -1042,7 +1042,7 @@
       "address": "3 Chome-3-28 Minamimachi, Mito, Ibaraki 310-0021, Japan",
       "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=LIGHT%20HOUSE%2C%203%20Chome-3-28%20Minamimachi%2C%20Mito%2C%20Ibaraki%20310-0021%2C%20Japan&query_place_id=ChIJEfVi-FEkImARYaQBoKgEerU",
       "startTime": "2027-02-06T17:00",
-      "durationMinutes": 210,
+      "durationMinutes": 195,
       "alternatives": [],
       "participants": [
         "james"
@@ -1050,12 +1050,25 @@
       "attendance": "individual-plan"
     },
     {
-      "name": "Return train Mito → Tokyo",
+      "name": "Mito LIGHT HOUSE → station / lockers / platform buffer",
+      "category": "activity",
+      "address": "Mito LIGHT HOUSE to Mito Station, Mito, Ibaraki",
+      "googleMapsUrl": null,
+      "startTime": "2027-02-06T20:15",
+      "durationMinutes": 38,
+      "alternatives": [],
+      "participants": [
+        "james"
+      ],
+      "attendance": "individual-plan"
+    },
+    {
+      "name": "Tokiwa 84 — Mito → Tokyo / booking target, NOT BOOKED",
       "category": "transport",
       "address": "Mito Station / JR limited express back to Tokyo",
       "googleMapsUrl": null,
-      "startTime": "2027-02-06T21:00",
-      "durationMinutes": 120,
+      "startTime": "2027-02-06T20:53",
+      "durationMinutes": 79,
       "alternatives": [],
       "participants": [
         "james"
@@ -2180,5 +2193,5 @@
       }
     ]
   },
-  "version": "c212d96c1afb964d18f06aa29f3d45e6e8004e702dfc3cec6ea1b826b2913f3c"
+  "version": "df6de0424c5d8ebec5c1d1d52700981bda08a449348b115dfa260c0fcc4ace90"
 }
